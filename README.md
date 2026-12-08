@@ -9,6 +9,11 @@ Skills, MCPs, guias e prompts para trabalhar com IA com critério, do primeiro p
 
 <br>
 
+[![Baixe a última versão do plugin](https://img.shields.io/github/v/release/Pandora-Tech-LTDA/pandora-box?label=%E2%AC%87%20baixe%20a%20%C3%BAltima%20vers%C3%A3o&style=for-the-badge&color=7024AE)](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip)<br>
+<sub>Um arquivo só, com todas as skills. [Como instalar](#instalação) · [Todas as versões](https://github.com/Pandora-Tech-LTDA/pandora-box/releases)</sub>
+
+<br>
+
 [![Licença do código: MIT](https://img.shields.io/badge/c%C3%B3digo-MIT-7024AE?style=flat-square)](LICENSE)
 [![Licença do conteúdo: CC BY 4.0](https://img.shields.io/badge/conte%C3%BAdo-CC%20BY%204.0-7024AE?style=flat-square)](LICENSE-CONTEUDO.md)
 [![Idiomas: português e inglês](https://img.shields.io/badge/idiomas-pt--BR%20%C2%B7%20en-161018?style=flat-square)](#english)
@@ -211,6 +216,9 @@ Encontrou um erro, tem uma dúvida ou quer sugerir um conteúdo? Abra uma [issue
 <img src="assets/banner-en.png" alt="Pandora Box. Open the box. Let knowledge spread. Skills, MCPs, guides and prompts for anyone to use. Beside it, an open isometric cube with points of light rising from it; at the bottom of the box, a white dot: hope." width="100%">
 
 **English** · [Português](#por-que-pandora-box)
+
+[![Download the latest plugin version](https://img.shields.io/github/v/release/Pandora-Tech-LTDA/pandora-box?label=%E2%AC%87%20download%20the%20latest%20version&style=for-the-badge&color=7024AE)](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip)<br>
+<sub>A single file with every skill. [How to install](#installation) · [All versions](https://github.com/Pandora-Tech-LTDA/pandora-box/releases)</sub>
 
 </div>
 
