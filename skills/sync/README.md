@@ -58,7 +58,7 @@ A maioria dos projetos com IA começa pela ferramenta e descobre o problema no m
 
 Funciona no Claude.ai, no Claude Cowork e no Claude Code, e é compatível com o OpenAI Codex, o VS Code com GitHub Copilot e outros agentes que leem o formato Agent Skills.
 
-Escolha a sua plataforma em [Como instalar as skills](../../guias/como-instalar-skills.md). No Claude.ai, no Cowork e no Claude Code, as cinco skills vêm juntas no plugin **pandora**, num arquivo só: [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest). Instaladas assim, elas aparecem como `/pandora:sync-docs` e assim por diante.
+Escolha a sua plataforma em [Como instalar as skills](../../guias/como-instalar-skills.md). No Claude.ai, no Cowork e no Claude Code, as cinco skills vêm juntas no plugin **pandora**, num arquivo só: [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip). Instaladas assim, elas aparecem como `/pandora:sync-docs` e assim por diante.
 
 ---
 
@@ -132,7 +132,7 @@ Most AI projects start with the tool and discover the problem halfway through. `
 
 Works on Claude.ai, Claude Cowork and Claude Code, and is compatible with OpenAI Codex, VS Code with GitHub Copilot and other agents that read the Agent Skills format.
 
-Pick your platform in [How to install the skills](../../guias/como-instalar-skills.md#english). On Claude.ai, Cowork and Claude Code, the five skills come together in the **pandora** plugin, in a single file: [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest). Installed this way, they show up as `/pandora:sync-docs` and so on.
+Pick your platform in [How to install the skills](../../guias/como-instalar-skills.md#english). On Claude.ai, Cowork and Claude Code, the five skills come together in the **pandora** plugin, in a single file: [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip). Installed this way, they show up as `/pandora:sync-docs` and so on.
 
 ## Credits and licenses
 
