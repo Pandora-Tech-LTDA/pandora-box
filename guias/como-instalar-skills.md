@@ -17,12 +17,12 @@ As skills da Pandora Box seguem o formato aberto [Agent Skills](https://agentski
 
 ## Downloads
 
-Todos os arquivos ficam em [Skills da Pandora Box](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/tag/skills) e são atualizados automaticamente a cada nova versão.
+Todos os arquivos ficam em [Skills da Pandora Box](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest) e são atualizados automaticamente a cada nova versão. Cada versão do plugin tem a sua release no GitHub, e o nome do arquivo traz o número da versão (por exemplo, `pandora-box-plugin_v0.3.2.zip`); o link abaixo leva sempre à mais recente.
 
 | Arquivo | Para quê |
 |---|---|
-| [pandora.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/pandora.zip) | **Plugin com todas as skills.** Um arquivo só, para Claude.ai, Cowork e Claude Code |
-| [sync-me.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/sync-me.zip) · [sync-docs.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/sync-docs.zip) · [sync-spec.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/sync-spec.zip) · [sync-mva.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/sync-mva.zip) · [syncdb.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/syncdb.zip) | Skills avulsas, para instalar só uma ou usar em outros agentes |
+| [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest) | **Plugin com todas as skills.** Um arquivo só, para Claude.ai, Cowork e Claude Code |
+| [sync-me.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-me.zip) · [sync-docs.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-docs.zip) · [sync-spec.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-spec.zip) · [sync-mva.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-mva.zip) · [syncdb.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/syncdb.zip) | Skills avulsas, para instalar só uma ou usar em outros agentes |
 
 > **Situação.** As cinco skills da família `/pandora:sync` estão publicadas e em teste (`sync-me` na versão 0.2, as demais na 0.1).
 
@@ -42,7 +42,7 @@ Comece pelo `/pandora:sync-docs`, que entrevista você sobre o projeto e registr
 | Problema | O que fazer |
 |---|---|
 | A IA não usa a skill | Abra uma nova conversa ou reinicie o aplicativo. Confira se a skill aparece na lista de skills da plataforma. |
-| O envio falha | O `pandora.zip` vai em *Personalizar → Plugins*; os .zip avulsos vão em *Personalizar → Skills*. Confira se a execução de código está ativada. |
+| O envio falha | O `pandora-box-plugin_vX.Y.Z.zip` vai em *Personalizar → Plugins*; os .zip avulsos vão em *Personalizar → Skills*. Confira se a execução de código está ativada. |
 | A skill faz todas as perguntas de uma vez, sem sugestões | Ela não carregou o `sync-me`. Instale o plugin completo e peça: "carregue a skill sync-me". |
 | Quero continuar o projeto em outra conversa | Salve o registro que o `/pandora:sync-docs` entregou, ou trabalhe numa pasta de projeto para que ele grave os arquivos em `sync/`. |
 
@@ -69,12 +69,12 @@ Pandora Box skills follow the open [Agent Skills](https://agentskills.io) format
 
 ## Downloads
 
-All files are on [Pandora Box Skills](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/tag/skills) and are updated automatically with every new version.
+All files are on [Pandora Box Skills](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest) and are updated automatically with every new version. Each plugin version has its own GitHub release, and the file name carries the version number (for example, `pandora-box-plugin_v0.3.2.zip`); the link below always goes to the latest one.
 
 | File | Purpose |
 |---|---|
-| [pandora.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/pandora.zip) | **Plugin with every skill.** A single file for Claude.ai, Cowork and Claude Code |
-| [sync-me.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/sync-me.zip) · [sync-docs.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/sync-docs.zip) · [sync-spec.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/sync-spec.zip) · [sync-mva.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/sync-mva.zip) · [syncdb.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/syncdb.zip) | Individual skills, to install just one or use with other agents |
+| [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest) | **Plugin with every skill.** A single file for Claude.ai, Cowork and Claude Code |
+| [sync-me.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-me.zip) · [sync-docs.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-docs.zip) · [sync-spec.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-spec.zip) · [sync-mva.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-mva.zip) · [syncdb.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/syncdb.zip) | Individual skills, to install just one or use with other agents |
 
 > **Status.** All five `/pandora:sync` skills are published and in testing (`sync-me` at version 0.2, the others at 0.1).
 
@@ -94,6 +94,6 @@ Start with `/pandora:sync-docs`, which interviews you about the project and reco
 | Problem | What to do |
 |---|---|
 | The AI doesn't use the skill | Start a new conversation or restart the app. Check that the skill shows up in the platform's skill list. |
-| The upload fails | `pandora.zip` goes in *Customize → Plugins*; individual .zip files go in *Customize → Skills*. Check that code execution is on. |
+| The upload fails | `pandora-box-plugin_vX.Y.Z.zip` goes in *Customize → Plugins*; individual .zip files go in *Customize → Skills*. Check that code execution is on. |
 | The skill asks everything at once, without suggestions | It didn't load `sync-me`. Install the full plugin and say: "load the sync-me skill". |
 | I want to continue the project in another conversation | Save the record `/pandora:sync-docs` gave you, or work in a project folder so it saves the files to `sync/`. |

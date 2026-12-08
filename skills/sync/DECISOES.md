@@ -44,7 +44,7 @@
 
 - **Situação (2026-11-19, primeira publicação):** `sync-me`, `sync-docs`, `sync-mva` e `syncdb` publicadas na versão 0.1, em teste. (Atualizada mais abaixo.)
 
-- **Instalação em um passo:** o repositório é um marketplace de plugins (`.claude-plugin/marketplace.json`) com o plugin `pandora` (raiz em `skills/`, manifesto em `skills/.claude-plugin/plugin.json`), que reúne todas as skills. O workflow publica `pandora.zip` (o plugin) e um .zip por skill; nos avulsos, a chave `disable-model-invocation` é removida porque o envio avulso de skills no Claude.ai não a aceita. Instaladas pelo plugin, as skills aparecem como `/pandora:<skill>`.
+- **Instalação em um passo:** o repositório é um marketplace de plugins (`.claude-plugin/marketplace.json`) com o plugin `pandora` (raiz em `skills/`, manifesto em `skills/.claude-plugin/plugin.json`), que reúne todas as skills. O workflow publica o plugin e um .zip por skill (ver "Releases por versão", abaixo); nos avulsos, a chave `disable-model-invocation` é removida porque o envio avulso de skills no Claude.ai não a aceita. Instaladas pelo plugin, as skills aparecem como `/pandora:<skill>`.
 
 - **Revisão do `sync-me` (v0.2, a partir do primeiro teste real):**
   1. começa pela visão do usuário e a devolve em um parágrafo, antes de abrir decisões;
@@ -71,3 +71,5 @@
 ## Em aberto
 
 - Testar a `/sync-spec` num projeto real e ajustar.
+
+- **Releases por versão (plugin 0.3.2):** cada versão do plugin (a `version` de `skills/.claude-plugin/plugin.json`) tem uma release própria no GitHub, com tag `v<versão>`, marcada como a mais recente. O plugin se chama `pandora-box-plugin_v<versão>.zip`; as skills avulsas mantêm o nome `<skill>.zip`. A documentação aponta para `releases/latest`, então os links não mudam a cada versão. Um novo push na `main` sem mudar a versão atualiza a release dessa versão. A antiga release `skills` (com `pandora.zip`) continua sendo atualizada só para não quebrar links já compartilhados.
