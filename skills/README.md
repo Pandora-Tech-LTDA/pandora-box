@@ -8,7 +8,7 @@ Skills abertas da Pandora para trabalhar com IA com critério. Este plugin reún
 
 ## Família /pandora:sync
 
-Skills que entrevistam você sobre o seu projeto antes de qualquer linha ser escrita. A IA pergunta em rodadas, sugere e mostra o que cada sugestão custa. As decisões ficam com você, e nas que importam um "sim" sem motivo não basta.
+Skills que entrevistam você sobre o seu projeto antes de qualquer linha ser escrita. A IA faz uma pergunta por vez, sugere e mostra o que cada sugestão custa. As decisões ficam com você, e nas que importam um "sim" sem motivo não basta.
 
 | Skill | Para quê |
 |---|---|
@@ -33,7 +33,7 @@ Páginas de cada skill: [sync-me](https://github.com/Pandora-Tech-LTDA/pandora-b
 
 ## Instalação
 
-- **Claude.ai e Cowork:** baixe [pandora.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/pandora.zip) e envie em *Personalizar → Plugins → Adicionar → Enviar plugin*.
+- **Claude.ai e Cowork:** baixe [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest) e envie em *Personalizar → Plugins → Adicionar → Enviar plugin*.
 - **Claude Code:** `/plugin install pandora --marketplace Pandora-Tech-LTDA/pandora-box`.
 - **Outras plataformas:** veja [Como instalar as skills](https://github.com/Pandora-Tech-LTDA/pandora-box/blob/main/guias/como-instalar-skills.md).
 
@@ -53,7 +53,7 @@ Pandora's open skills for working with AI with sound judgment. This plugin bundl
 
 ## /pandora:sync family
 
-Skills that interview you about your project before a single line is written. The AI asks in rounds, makes suggestions and shows what each suggestion costs. You make the decisions, and on the ones that matter a "yes" without a reason is not enough.
+Skills that interview you about your project before a single line is written. The AI asks one question at a time, makes suggestions and shows what each suggestion costs. You make the decisions, and on the ones that matter a "yes" without a reason is not enough.
 
 | Skill | Purpose |
 |---|---|
@@ -80,7 +80,7 @@ The skills are written in Brazilian Portuguese and work in any language.
 
 ## Installation
 
-- **Claude.ai and Cowork:** download [pandora.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/pandora.zip) and upload it in *Customize → Plugins → Add → Upload plugin*.
+- **Claude.ai and Cowork:** download [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest) and upload it in *Customize → Plugins → Add → Upload plugin*.
 - **Claude Code:** `/plugin install pandora --marketplace Pandora-Tech-LTDA/pandora-box`.
 - **Other platforms:** see [How to install the skills](https://github.com/Pandora-Tech-LTDA/pandora-box/blob/main/guias/como-instalar-skills.md#english).
 

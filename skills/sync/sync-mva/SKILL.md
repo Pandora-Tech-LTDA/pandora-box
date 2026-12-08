@@ -43,7 +43,7 @@ Carregue a skill **`sync-me`** e siga o método dela. A visão já está no regi
 Se não conseguir carregar o `sync-me`, aplique estas regras mínimas:
 
 - Devolva a visão em um parágrafo antes de abrir decisões.
-- Pergunte em rodadas numeradas, só o que sustenta a visão; assuma o que é reversível e liste como "assumi".
+- Faça uma pergunta por vez, só o que sustenta a visão; assuma o que é reversível e liste como "assumi".
 - Em cada pergunta, uma linha de sugestão e uma de custo. Escreva perguntas abertas.
 - Nas decisões que sustentam a visão, peça o motivo de um "sim" sozinho.
 - Guarde os riscos numa lista e ofereça analisá-los; não os imponha a cada pergunta.

@@ -6,7 +6,7 @@
 
 O Cowork usa os plugins da sua conta do Claude. Se você já instalou pelo Claude.ai, não precisa fazer nada.
 
-1. **Baixe o plugin [pandora.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/pandora.zip).**
+1. **Baixe o plugin [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest).**
 2. **Envie o plugin** em *Personalizar → Plugins → Adicionar → Enviar plugin* (*Customize → Plugins → Add → Upload plugin*).
 3. **Teste.** Abra o Cowork numa pasta de projeto e digite `/` no chat. As skills aparecem com o nome do plugin na frente, como `/pandora:sync-docs`.
 
@@ -26,7 +26,7 @@ Como o Cowork trabalha numa pasta do seu computador, o `/pandora:sync-docs` grav
 
 Cowork uses the plugins in your Claude account. If you already installed through Claude.ai, there is nothing else to do.
 
-1. **Download the plugin [pandora.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/download/skills/pandora.zip).**
+1. **Download the plugin [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest).**
 2. **Upload it** in *Customize → Plugins → Add → Upload plugin*.
 3. **Test it.** Open Cowork in a project folder and type `/` in the chat. The skills show up with the plugin name in front, such as `/pandora:sync-docs`.
 

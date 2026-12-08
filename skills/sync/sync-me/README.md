@@ -32,14 +32,13 @@ Instalação: veja [Como instalar as skills](../../../guias/como-instalar-skills
 
 1. A IA pede a sua visão e a devolve em um parágrafo.
 2. Mostra os temas e quantas decisões faltam.
-3. Pergunta em rodadas numeradas, cada pergunta com uma sugestão e o que ela custa. Você responde pelo número.
+3. Faz uma pergunta por vez, cada uma com uma sugestão e o que ela custa, e espera a sua resposta antes da próxima.
 4. Lista o que assumiu ("Assumi: …") para você corrigir, e guarda os riscos para oferecer depois.
 5. Quando a visão está clara, oferece fechar.
 
 ### Dicas
 
 - Discorde quando não concordar. "Não sei" também é uma resposta válida.
-- Prefere uma pergunta por vez? É só pedir.
 - Quer pensar sem influência? Peça para esconder as sugestões.
 
 ## Resultados esperados
@@ -93,14 +92,13 @@ Installation: see [How to install the skills](../../../guias/como-instalar-skill
 
 1. The AI asks for your vision and plays it back in one paragraph.
 2. It shows the topics and how many decisions are left.
-3. It asks in numbered rounds, each question with a suggestion and its cost. You answer by number.
+3. It asks one question at a time, each with a suggestion and its cost, and waits for your answer before the next.
 4. It lists what it assumed ("Assumed: …") for you to correct, and keeps risks to offer later.
 5. When the vision is clear, it offers to wrap up.
 
 ### Tips
 
 - Disagree when you don't agree. "I don't know" is a valid answer.
-- Prefer one question at a time? Just ask.
 - Want to think without influence? Ask it to hide suggestions.
 
 ## Expected results

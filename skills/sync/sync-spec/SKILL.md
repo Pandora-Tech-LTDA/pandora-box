@@ -23,7 +23,7 @@ O `/sync-spec` parte do que o `/sync-docs` registrou. Procure, nesta ordem:
 
 ## 2. O método
 
-Carregue a skill **`sync-me`** e siga o método dela: visão primeiro, rodadas só com o que sustenta a visão, suposições declaradas ("assumi…"), sugestão e custo em uma linha, riscos oferecidos e não impostos. Se não conseguir carregar, aplique essas mesmas regras.
+Carregue a skill **`sync-me`** e siga o método dela: visão primeiro, uma pergunta por vez e só o que sustenta a visão, suposições declaradas ("assumi…"), sugestão e custo em uma linha, riscos oferecidos e não impostos. Se não conseguir carregar, aplique essas mesmas regras.
 
 ## 3. Tom de professor, em blocos
 
