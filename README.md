@@ -4,8 +4,12 @@
 
 <br>
 
-**A caixa de conhecimento aberto da Pandora.**<br>
-Skills, MCPs, guias e prompts para trabalhar com IA com critério, do primeiro passo ao uso avançado.
+## Crie projetos com IA com mais confiança
+
+Você responde às perguntas; o Pandora Box extrai o que você sabe e transforma em documentação para o desenvolvimento.<br>
+Durante a conversa, você vê nascer o glossário, as decisões e a spec do projeto, prontos para guiar a IA que vai construir.
+
+<sub>A caixa de conhecimento aberto da Pandora: skills, MCPs, guias e prompts para trabalhar com IA com critério, do primeiro passo ao uso avançado.</sub>
 
 <br>
 
@@ -216,6 +220,11 @@ Encontrou um erro, tem uma dúvida ou quer sugerir um conteúdo? Abra uma [issue
 <img src="assets/banner-en.png" alt="Pandora Box. Open the box. Let knowledge spread. Skills, MCPs, guides and prompts for anyone to use. Beside it, an open isometric cube with points of light rising from it; at the bottom of the box, a white dot: hope." width="100%">
 
 **English** · [Português](#por-que-pandora-box)
+
+## Build projects with AI with more confidence
+
+You answer the questions; Pandora Box draws out what you know and turns it into documentation for development.<br>
+During the conversation, you watch the glossary, the decisions and the project spec take shape, ready to guide the AI that will build it.
 
 [![Download the latest plugin version](https://img.shields.io/github/v/release/Pandora-Tech-LTDA/pandora-box?label=%E2%AC%87%20download%20the%20latest%20version&style=for-the-badge&color=7024AE)](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip)<br>
 <sub>A single file with every skill. [How to install](#installation) · [All versions](https://github.com/Pandora-Tech-LTDA/pandora-box/releases)</sub>
