@@ -67,15 +67,15 @@ Cada skill tem uma página com o que é, quando usar, como usar e o que esperar:
 
 As skills seguem o formato aberto [Agent Skills](https://agentskills.io) e funcionam no Claude e em outros agentes compatíveis. Elas são escritas para o Claude; nas demais plataformas, o formato é compatível, mas o comportamento ainda não foi validado.
 
-**Um arquivo só.** No Claude.ai, no Cowork e no Claude Code, todas as skills vêm juntas no plugin **pandora**: baixe [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest) e envie em *Personalizar → Plugins*, ou instale direto do repositório. Skills avulsas e demais arquivos ficam em [Skills da Pandora Box](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest).
+**Um arquivo só.** No Claude.ai, no Cowork e no Claude Code, todas as skills vêm juntas no plugin **pandora**: baixe [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip) e envie em *Personalizar → Plugins*, ou instale direto do repositório. Skills avulsas e demais arquivos ficam em [Skills da Pandora Box](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest).
 
 Clique na sua plataforma:
 
 <details>
 <summary><strong>Claude.ai (navegador, desktop e celular)</strong> · Suportado</summary>
 
-1. **Baixe o plugin [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest).** É um arquivo só, com todas as skills da Pandora Box.
-2. **Envie o plugin.** Abra *Personalizar → Plugins* (em inglês, *Customize → Plugins*), clique em **Adicionar → Enviar plugin** (*Add → Upload plugin*) e escolha o `pandora-box-plugin_vX.Y.Z.zip`.
+1. **Baixe o plugin [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip).** É um arquivo só, com todas as skills da Pandora Box.
+2. **Envie o plugin.** Abra *Personalizar → Plugins* (em inglês, *Customize → Plugins*), clique em **Adicionar → Enviar plugin** (*Add → Upload plugin*) e escolha o `pandora-box-plugin_latest.zip`.
 3. **Teste.** Em uma nova conversa, escreva: *"Use a skill sync-docs para me ajudar a entender o processo de análise de frequência dos funcionários."*
 
 O plugin fica na sua conta e vale também no Cowork e no Claude Code.
@@ -91,7 +91,7 @@ O plugin fica na sua conta e vale também no Cowork e no Claude Code.
 
 O Cowork usa os plugins da sua conta do Claude. Se você já instalou pelo Claude.ai, não precisa fazer nada.
 
-1. **Baixe o plugin [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest).**
+1. **Baixe o plugin [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip).**
 2. **Envie o plugin** em *Personalizar → Plugins → Adicionar → Enviar plugin* (*Customize → Plugins → Add → Upload plugin*).
 3. **Teste.** Abra o Cowork numa pasta de projeto e digite `/` no chat. As skills aparecem com o nome do plugin na frente, como `/pandora:sync-docs`.
 
@@ -259,15 +259,15 @@ Each skill has its own page with what it is, when to use it, how to use it and w
 
 The skills follow the open [Agent Skills](https://agentskills.io) format and work in Claude and other compatible agents. They are written for Claude; on other platforms the format is compatible, but behavior has not been validated yet.
 
-**A single file.** On Claude.ai, Cowork and Claude Code, every skill comes together in the **pandora** plugin: download [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest) and upload it in *Customize → Plugins*, or install it straight from the repository. Individual skills and other files are on [Pandora Box Skills](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest).
+**A single file.** On Claude.ai, Cowork and Claude Code, every skill comes together in the **pandora** plugin: download [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip) and upload it in *Customize → Plugins*, or install it straight from the repository. Individual skills and other files are on [Pandora Box Skills](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest).
 
 Click your platform:
 
 <details>
 <summary><strong>Claude.ai (web, desktop and mobile)</strong> · Supported</summary>
 
-1. **Download the plugin [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest).** It is a single file with every Pandora Box skill.
-2. **Upload the plugin.** Open *Customize → Plugins*, click **Add → Upload plugin** and choose `pandora-box-plugin_vX.Y.Z.zip`.
+1. **Download the plugin [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip).** It is a single file with every Pandora Box skill.
+2. **Upload the plugin.** Open *Customize → Plugins*, click **Add → Upload plugin** and choose `pandora-box-plugin_latest.zip`.
 3. **Test it.** In a new conversation, write: *"Use the sync-docs skill to help me understand the employee attendance analysis process."*
 
 The plugin belongs to your account and also works in Cowork and Claude Code.
@@ -283,7 +283,7 @@ The plugin belongs to your account and also works in Cowork and Claude Code.
 
 Cowork uses the plugins in your Claude account. If you already installed through Claude.ai, there is nothing else to do.
 
-1. **Download the plugin [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest).**
+1. **Download the plugin [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip).**
 2. **Upload it** in *Customize → Plugins → Add → Upload plugin*.
 3. **Test it.** Open Cowork in a project folder and type `/` in the chat. The skills show up with the plugin name in front, such as `/pandora:sync-docs`.
 

@@ -7,6 +7,7 @@ name: Publicar skills
 # publica numa release por versão (tag v<versão>, com a "version" do plugin.json):
 # https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest
 #   pandora-box-plugin_v<versão>.zip  (o plugin)
+#   pandora-box-plugin_latest.zip      (cópia com nome fixo; link direto em releases/latest/download/pandora-box-plugin_latest.zip)
 #   <skill>.zip                        (skills avulsas; link fixo em releases/latest/download/<skill>.zip)
 # Um push sem mudar a versão atualiza a release dessa versão.
 # A release antiga "skills" (pandora.zip) continua atualizada só para não quebrar links já compartilhados.
@@ -50,7 +51,8 @@ jobs:
           versao="$(jq -r .version skills/.claude-plugin/plugin.json)"
           echo "VERSAO=$versao" >> "$GITHUB_ENV"
           (cd build && zip -qr "$GITHUB_WORKSPACE/dist/pandora-box-plugin_v$versao.zip" pandora)
-          echo "plugin: pandora-box-plugin_v$versao.zip"
+          cp "dist/pandora-box-plugin_v$versao.zip" dist/pandora-box-plugin_latest.zip  # nome fixo: releases/latest/download/pandora-box-plugin_latest.zip
+          echo "plugin: pandora-box-plugin_v$versao.zip (e pandora-box-plugin_latest.zip)"
           # 2. Uma skill por arquivo (para quem prefere instalar só uma, ou outros agentes).
           #    O envio avulso de skills no Claude.ai não aceita a chave disable-model-invocation.
           mkdir -p build/avulsas
@@ -91,5 +93,6 @@ jobs:
             mkdir -p legado
             cp dist/*.zip legado/
             mv "legado/pandora-box-plugin_v$VERSAO.zip" legado/pandora.zip
+            rm legado/pandora-box-plugin_latest.zip
             gh release upload skills legado/*.zip --clobber
           fi

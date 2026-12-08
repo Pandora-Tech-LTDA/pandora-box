@@ -33,7 +33,7 @@ Páginas de cada skill: [sync-me](https://github.com/Pandora-Tech-LTDA/pandora-b
 
 ## Instalação
 
-- **Claude.ai e Cowork:** baixe [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest) e envie em *Personalizar → Plugins → Adicionar → Enviar plugin*.
+- **Claude.ai e Cowork:** baixe [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip) e envie em *Personalizar → Plugins → Adicionar → Enviar plugin*.
 - **Claude Code:** `/plugin install pandora --marketplace Pandora-Tech-LTDA/pandora-box`.
 - **Outras plataformas:** veja [Como instalar as skills](https://github.com/Pandora-Tech-LTDA/pandora-box/blob/main/guias/como-instalar-skills.md).
 
@@ -80,7 +80,7 @@ The skills are written in Brazilian Portuguese and work in any language.
 
 ## Installation
 
-- **Claude.ai and Cowork:** download [pandora-box-plugin_vX.Y.Z.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest) and upload it in *Customize → Plugins → Add → Upload plugin*.
+- **Claude.ai and Cowork:** download [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip) and upload it in *Customize → Plugins → Add → Upload plugin*.
 - **Claude Code:** `/plugin install pandora --marketplace Pandora-Tech-LTDA/pandora-box`.
 - **Other platforms:** see [How to install the skills](https://github.com/Pandora-Tech-LTDA/pandora-box/blob/main/guias/como-instalar-skills.md#english).
 
