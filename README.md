@@ -6,8 +6,8 @@
 
 ## Crie projetos com IA com mais confiança
 
-Você responde às perguntas; o Pandora Box extrai o que você sabe e transforma em documentação para o desenvolvimento.<br>
-Durante a conversa, você vê nascer o glossário, as decisões e a spec do projeto, prontos para guiar a IA que vai construir.
+<b> ✅ Você responde às perguntas;</b> o Pandora Box extrai o que você sabe e <b>transforma em documentação</b> para o desenvolvimento.
+Durante a conversa, você <i>vê nascer o glossário, as decisões e a spec do projeto</i>, prontos para guiar a IA que vai construir.
 
 <sub>A caixa de conhecimento aberto da Pandora: skills, MCPs, guias e prompts para trabalhar com IA com critério, do primeiro passo ao uso avançado.</sub>
 
