@@ -10,12 +10,12 @@ Entreviste o usuário sobre o projeto dele até chegarem a um entendimento compa
 
 ## O método de entrevista
 
-Carregue a skill **`sync-me`** e siga o método dela: visão primeiro, rodadas com só o que sustenta a visão, suposições declaradas, sugestão e custo em uma linha, riscos oferecidos e não impostos, fatos são seus e decisões são do usuário, e nada é construído sem confirmação.
+Carregue a skill **`sync-me`** e siga o método dela: visão primeiro, uma pergunta por vez e só o que sustenta a visão, suposições declaradas, sugestão e custo em uma linha, riscos oferecidos e não impostos, fatos são seus e decisões são do usuário, e nada é construído sem confirmação.
 
 Se não conseguir carregar o `sync-me`, aplique estas regras mínimas:
 
 - Comece pedindo a visão do usuário e devolva-a em um parágrafo.
-- Pergunte em rodadas numeradas, só o que sustenta a visão; assuma o que é reversível e liste como "assumi".
+- Faça uma pergunta por vez, só o que sustenta a visão; assuma o que é reversível e liste como "assumi".
 - Em cada pergunta, uma linha de sugestão e uma de custo. Escreva perguntas abertas.
 - Nas decisões que sustentam a visão, peça o motivo de um "sim" sozinho.
 - Guarde os riscos numa lista e ofereça analisá-los; não os imponha a cada pergunta.
@@ -85,7 +85,7 @@ Se uma decisão nova substitui uma antiga, não apague a antiga: marque-a como *
 
 Mantenha as seções **Visão**, **Em aberto**, **Suposições** e **Riscos** sempre atualizadas no topo do arquivo: é delas que o `/sync-spec` e o `/sync-mva` partem em outra conversa.
 
-Sem arquivos, mantenha os dois registros no chat e mostre a versão atualizada a cada duas ou três rodadas, para o usuário não perder nada.
+Sem arquivos, mantenha os dois registros no chat e mostre a versão atualizada a cada quatro ou cinco perguntas, para o usuário não perder nada.
 
 ## Encerramento
 

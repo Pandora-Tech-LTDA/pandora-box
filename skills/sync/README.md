@@ -16,7 +16,7 @@ A maioria dos projetos com IA começa pela ferramenta e descobre o problema no m
 
 **A IA começa pela sua visão.** A primeira pergunta é como você imagina o projeto funcionando. A IA devolve essa visão em um parágrafo e mostra quantas decisões faltam para ela ficar de pé.
 
-**A IA pergunta em rodadas, e só o que importa.** O projeto é tratado como uma árvore de decisões. Em cada rodada, a IA faz todas as perguntas que já podem ser respondidas e espera as suas respostas antes de seguir. Cada resposta libera as perguntas seguintes. O que é reversível ou de baixo impacto a IA assume e lista como "assumi", para você corrigir se quiser.
+**A IA faz uma pergunta por vez, e só o que importa.** O projeto é tratado como uma árvore de decisões. A IA pergunta primeiro o que mais muda a sua visão e espera a sua resposta antes de seguir. Cada resposta libera as perguntas seguintes. O que é reversível ou de baixo impacto a IA assume e lista como "assumi", para você corrigir se quiser.
 
 **Cada sugestão mostra o que custa.** A IA recomenda um caminho e diz o que se perde com ele. Assim você tem um motivo concreto para concordar ou discordar. Se preferir pensar sem influência, peça para esconder as sugestões.
 
@@ -36,7 +36,7 @@ A maioria dos projetos com IA começa pela ferramenta e descobre o problema no m
 | [`/pandora:sync-spec`](sync-spec/) | Especificar um produto com telas para uma IA de código construir | `sync/spec.md`: propósito, estado de pronto, acesso e segurança, telas, arquitetura, padrão visual e plano de etapas | v0.1, em teste |
 | [`/pandora:sync-mva`](sync-mva/) | Montar um MVA a partir do registro do `/pandora:sync-docs` | Prompt do agente com testes automatizados, documentos de referência e manual de montagem no Cowork | v0.1, em teste |
 | [`/pandora:syncdb`](syncdb/) | Criar dados de exemplo sem expor dados reais | Bases sintéticas em CSV ou Markdown, a partir de um arquivo de exemplo | v0.1, em teste |
-| [`/pandora:sync-me`](sync-me/) | Amadurecer uma ideia ou projeto, sem gerar arquivos. É também o método de entrevista usado pelas outras skills. | Resumo com decisões, discordâncias e perguntas em aberto | v0.2, em teste |
+| [`/pandora:sync-me`](sync-me/) | Amadurecer uma ideia ou projeto, sem gerar arquivos. É também o método de entrevista usado pelas outras skills. | Resumo com decisões, discordâncias e perguntas em aberto | v0.3, em teste |
 
 ### O fluxo recomendado
 
@@ -94,7 +94,7 @@ Most AI projects start with the tool and discover the problem halfway through. `
 
 **The AI starts from your vision.** The first question is how you picture the project working. The AI plays that vision back in one paragraph and shows how many decisions are left to make it stand.
 
-**The AI asks in rounds, and only what matters.** The project is treated as a decision tree. In each round, the AI asks every question that can already be answered and waits for your answers before moving on. Each answer unlocks the next questions. Anything reversible or low-impact the AI assumes and lists as "assumed", for you to correct if you want.
+**The AI asks one question at a time, and only what matters.** The project is treated as a decision tree. The AI first asks what changes your vision the most and waits for your answer before moving on. Each answer unlocks the next questions. Anything reversible or low-impact the AI assumes and lists as "assumed", for you to correct if you want.
 
 **Every suggestion shows its cost.** The AI recommends a path and says what you give up with it, so you have a concrete reason to agree or disagree. If you prefer to think without influence, ask it to hide the suggestions.
 
@@ -112,7 +112,7 @@ Most AI projects start with the tool and discover the problem halfway through. `
 | [`/pandora:sync-spec`](sync-spec/) | Specify a product with screens for a coding AI to build | `sync/spec.md`: purpose, done state, access and security, screens, architecture, visual standard and step plan | v0.1, testing |
 | [`/pandora:sync-mva`](sync-mva/) | Build an MVA (Minimum Viable Automation) from the `/pandora:sync-docs` record | Agent prompt with automated tests, reference documents and a Cowork setup manual | v0.1, testing |
 | [`/pandora:syncdb`](syncdb/) | Create sample data without exposing real data | Synthetic datasets in CSV or Markdown, from a sample file | v0.1, testing |
-| [`/pandora:sync-me`](sync-me/) | Develop an idea or project, without creating files. It is also the interview method the other skills use. | Summary of decisions, disagreements and open questions | v0.2, testing |
+| [`/pandora:sync-me`](sync-me/) | Develop an idea or project, without creating files. It is also the interview method the other skills use. | Summary of decisions, disagreements and open questions | v0.3, testing |
 
 ### Recommended flow
 

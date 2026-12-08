@@ -40,7 +40,7 @@ Todo o material é aberto. Leia, copie, adapte e use, citando a fonte.
 
 **Skills que entrevistam você sobre o seu projeto antes de qualquer linha ser escrita.**
 
-A maioria dos projetos com IA começa pela ferramenta. O `/pandora:sync` começa pelas perguntas: o que você quer resolver, para quem, com quais dados e com qual critério de sucesso. A IA pergunta em rodadas, sugere e mostra o custo de cada sugestão. As decisões ficam com você, e nas que importam um "sim" sem motivo não basta.
+A maioria dos projetos com IA começa pela ferramenta. O `/pandora:sync` começa pelas perguntas: o que você quer resolver, para quem, com quais dados e com qual critério de sucesso. A IA faz uma pergunta por vez, sugere e mostra o custo de cada sugestão. As decisões ficam com você, e nas que importam um "sim" sem motivo não basta.
 
 No fim, você sai com o projeto documentado e com o próximo passo pronto: a **spec** para uma IA de código construir um produto com telas, ou o **MVA** para testar uma automação.
 
@@ -234,7 +234,7 @@ Everything here is open. Read, copy, adapt and use it, with attribution.
 
 **Skills that interview you about your project before a single line is written.**
 
-Most AI projects start with the tool. `/pandora:sync` starts with questions: what you want to solve, for whom, with which data and with which success criteria. The AI asks in rounds, makes suggestions and shows what each suggestion costs. You make the decisions, and on the ones that matter a "yes" without a reason is not enough.
+Most AI projects start with the tool. `/pandora:sync` starts with questions: what you want to solve, for whom, with which data and with which success criteria. The AI asks one question at a time, makes suggestions and shows what each suggestion costs. You make the decisions, and on the ones that matter a "yes" without a reason is not enough.
 
 You end up with a documented project and the next step ready: the **spec** for a coding AI to build a product with screens, or the **MVA** (Minimum Viable Automation) to test an automation.
 

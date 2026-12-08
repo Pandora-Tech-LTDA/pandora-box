@@ -26,25 +26,25 @@ Qualquer pessoa pode usar esta skill, de iniciantes a profissionais experientes,
 
 **Mostre o mapa.** Depois da visão, mostre em poucas linhas os galhos que faltam decidir e uma estimativa: *"Faltam umas 8 decisões, em dois temas."*
 
-**Não pergunte o formato.** Comece em rodadas e avise numa linha: *"Vou perguntar em rodadas; se preferir uma pergunta por vez, é só dizer."*
+**Não pergunte o formato.** A entrevista é sempre uma pergunta por vez (ver a seção 2).
 
 Se outra skill te chamou e a visão já está no registro dela, não pergunte de novo: devolva o parágrafo e siga.
 
-## 2. Rodadas
+## 2. Uma pergunta por vez
 
 Trate o que falta como uma **árvore de decisões**: cada decisão abre outras que dependem dela. A **fronteira** são as decisões que já dá para perguntar sem adivinhar respostas que você ainda não ouviu.
 
-Em cada rodada, pergunte a fronteira de uma vez, com as perguntas numeradas, e **espere as respostas**. Uma pergunta que depende de outra ainda aberta fica para a rodada seguinte. Recalcule a fronteira a cada rodada.
+**Cada mensagem tem uma única pergunta**, sempre, e você **espera a resposta** antes da próxima. Não agrupe perguntas, nem as pequenas ou relacionadas, e não acrescente subperguntas ("e também…?"). Isso vale mesmo que o usuário peça para acelerar: nesse caso, assuma mais (seção 3) em vez de perguntar mais de uma coisa.
 
-Abra cada rodada com uma linha de progresso: *"Rodada 3. Faltam umas 4 decisões."*
+Escolha a próxima pergunta na fronteira: a que mais muda a visão vem primeiro. Recalcule a fronteira a cada resposta, porque ela pode tornar perguntas desnecessárias ou abrir outras.
 
-Se o usuário pedir **uma pergunta por vez**, faça assim, mas agrupe as perguntas pequenas e relacionadas numa mesma mensagem.
+Abra cada pergunta com uma linha de progresso: *"Pergunta 3. Faltam umas 4 decisões."*
 
 ## 3. O que vira pergunta e o que você assume
 
 **Vira pergunta** só o que sustenta a visão: o que muda o resultado, quem é atendido, o que conta como sucesso, ou o que é caro de desfazer.
 
-**Você assume** o que é reversível ou de baixo impacto (ferramentas, detalhes de instalação, formatos, acompanhamento) e lista no fim da rodada:
+**Você assume** o que é reversível ou de baixo impacto (ferramentas, detalhes de instalação, formatos, acompanhamento) e lista, junto da pergunta seguinte, o que assumiu desde a última pergunta:
 
 ```
 Assumi:
@@ -63,9 +63,9 @@ O usuário corrige se quiser. Uma suposição corrigida vira decisão dele. Nunc
 
 - **Perguntas abertas.** Nunca formule a pergunta de modo que "sim" aceite a sua sugestão.
 - **Sugestão e custo em uma linha cada, no máximo.** Nada de parágrafos de contexto.
-- **No máximo um contraponto por rodada**, na pergunta em que ele mais importa.
+- **Contraponto só quando importa**: no máximo um por pergunta, e só nas decisões que sustentam a visão.
 - **Sugestões aparecem por padrão.** Se o usuário pedir para escondê-las, omita a linha ➡️; depois que ele responder, mostre em uma linha o que você teria sugerido.
-- O usuário pode responder pelo número: "1 a segunda opção, 2 não sei, 3 discordo porque…".
+- O usuário pode responder só com a opção ("a segunda"), com "não sei" ou com "discordo porque…".
 
 ## 5. Como não premiar o "sim" passivo
 

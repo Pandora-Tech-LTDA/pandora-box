@@ -18,7 +18,7 @@
   - O `/sync-mva` usa o `syncdb` para criar a base sintética do MVA.
 - **`syncdb`:** skill específica para construir bases de dados com dados sintéticos. Pode receber um arquivo de referência (XLS, CSV ou qualquer outro formato de dados) e gerar dados sintéticos de acordo com ele. Funciona nos dois modos: chamada pelo `/sync-mva` ou direto pelo usuário (`/syncdb`).
 - **Ambiente:** Claude.ai, Claude Cowork e Claude Code (plataformas principais). Por seguirem o formato aberto Agent Skills, as skills também são documentadas para OpenAI Codex, VS Code com GitHub Copilot e outros agentes compatíveis, marcadas como "compatível, não testado". Há um guia de instalação por plataforma em `guias/instalar/`. No Claude.ai e no Cowork, a instalação é pelo envio de um .zip por skill; os .zip são gerados automaticamente (workflow `publicar-skills`) e publicados na release `skills` do GitHub, com links fixos.
-- **Ritmo da entrevista:** igual ao `grilling`, em rodadas com todas as perguntas que já podem ser feitas, numeradas. Também aceita uma pergunta por vez.
+- **Ritmo da entrevista:** sempre uma pergunta por vez, a que mais muda a visão primeiro, esperando a resposta antes da próxima. Não agrupa perguntas, nem as pequenas. (Revisado: a primeira versão seguia o `grilling`, em rodadas numeradas com toda a fronteira, e aceitava uma pergunta por vez como opção.)
 - **Resposta recomendada:** aparece por padrão, e o usuário tem a opção de escondê-la, para responder sem ver a sugestão da IA.
 - **`/sync-mva` usa as etapas 3 a 5 do MVA** (modelagem → hipótese → contexto) como árvore de decisões. Referência principal: `references/mva/templates/agente-construtor-mva-v0.1.md`.
 - **Pacote do `/sync-mva` (v1):**
@@ -50,12 +50,12 @@
   1. começa pela visão do usuário e a devolve em um parágrafo, antes de abrir decisões;
   2. assume o que é reversível ou de baixo impacto e lista como "assumi"; só vira pergunta o que sustenta a visão;
   3. riscos ficam numa lista e são oferecidos ("quer analisar os riscos?"), não impostos a cada pergunta;
-  4. mostra o mapa dos temas e uma estimativa de quantas decisões faltam, atualizada a cada rodada;
+  4. mostra o mapa dos temas e uma estimativa de quantas decisões faltam, atualizada a cada pergunta;
   5. respeita os temas e a ordem que o usuário trouxe;
   6. pede o motivo de um "sim" só nas decisões que sustentam a visão (substitui a regra anterior, que valia para toda decisão, e a de abrir com desafio quando o usuário aceita tudo);
-  7. não pergunta o formato: começa em rodadas e avisa que dá para mudar; em "uma por vez", agrupa as perguntas pequenas;
+  7. não pergunta o formato: sempre uma pergunta por vez (revisado; antes começava em rodadas);
   8. oferece o fechamento quando a visão está clara, mesmo com pendências;
-  9. mensagens curtas: sugestão e custo em uma linha cada, no máximo um contraponto por rodada.
+  9. mensagens curtas: sugestão e custo em uma linha cada, contraponto só nas decisões que sustentam a visão.
 
 - **Nova skill `/sync-spec` (decidido o nome e o papel):** gera o mapa de requisitos (`sync/spec.md`; o nome inicial `sync/requisitos.md` foi substituído, ver D18 em `sync/decisoes.md`), a documentação necessária para começar a desenvolver, incluindo a parte visual: referências, direção visual, telas e wireframes. Parte do registro do `/sync-docs` sem reentrevistar o que já foi decidido. Fontes: só as ideias de `to-spec` (Matt Pocock, MIT), `wireframes` (ba-toolkit, MIT) e `aidlc-requirements` (AWS, MIT-0), com crédito em `sync-spec/FONTES.md` (D14).
 - **Próximo passo depois do `/sync-docs`:** o `/sync-docs` recomenda, com o motivo, o caminho mais coerente: **`/sync-mva`** quando o projeto é uma automação ou um agente que trabalha sobre documentos e dados e precisa testar valor rápido; **`/sync-spec`** quando é um produto ou software com telas, que vai ser desenvolvido. Quando for os dois (uma automação que depois vira produto), recomenda MVA primeiro e spec depois. A escolha final é do usuário.
