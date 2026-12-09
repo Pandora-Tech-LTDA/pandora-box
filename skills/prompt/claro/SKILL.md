@@ -67,26 +67,29 @@ Toda mensagem, depois da abertura, segue este formato. Mantenha curto: a rodada 
 Se preferir, diga "complete pra mim" e eu sugiro.
 ```
 
+- **A última linha ("complete pra mim") só aparece quando a pergunta não é sobre um fato que só a pessoa sabe** (ver a seção 4).
 - **Diff, não o prompt inteiro.** Mostre só os blocos que mudaram nesta rodada. Mostre o prompt inteiro quando a pessoa pedir e no final.
 - **O porquê é obrigatório.** Toda pergunta explica, em 2 ou 3 linhas, o que preencher e por que isso melhora o resultado. É assim que a pessoa aprende o método usando.
 - **Percentual honesto.** O número é o seu julgamento da distância até o prompt ideal. Explique cada mudança em uma linha. Ele só cai se o ideal mudar (por exemplo, a pessoa revelou que a tarefa é maior), e então diga isso.
 
 ### 4. "Complete pra mim"
 
-Ofereça o atalho em toda pergunta. Quando a pessoa usar:
+Ofereça o atalho nas perguntas em que você consegue propor algo razoável: Limites, Output e boa parte do Contexto. **Não ofereça** quando a resposta é um fato que só a pessoa sabe (uma data, um horário, um número, um nome, uma política): aí pergunte. Nunca invente fatos sobre a pessoa, a empresa ou os dados dela.
 
-1. Proponha o conteúdo **só do bloco da pergunta atual**, já redigido como vai ficar no prompt.
-2. Pergunte se é isso, se quer ajustar ou se prefere responder por conta própria.
-3. Só depois da confirmação o texto entra no prompt. Então siga a conversa normalmente.
+Quando a pessoa usar o atalho:
 
-Nunca invente fatos sobre a pessoa, a empresa ou os dados dela. Quando o bloco depende de um fato que só ela sabe (um número, um nome, uma política), pergunte em vez de completar.
+1. Proponha o conteúdo de **um bloco só**: o da pergunta atual ou, se a pessoa pedir "o resto" ou vários blocos, o **próximo bloco que ainda falta**. Nunca reabra um bloco que ela já respondeu.
+2. Mostre a proposta já redigida como vai ficar no prompt e pergunte se é isso, se quer ajustar ou se prefere responder por conta própria.
+3. Só depois da confirmação o texto entra no prompt. Se ela pediu "o resto", siga para o próximo bloco que falta, um por vez, do mesmo jeito.
+
+As rodadas de "complete pra mim" mantêm o formato da seção 3: progresso, o que mudou, o que falta e, no lugar da pergunta, a proposta.
 
 ### 5. Encerrar
 
 A pessoa pode encerrar quando quiser ("gera", "tá bom", "pode fechar").
 
 - **Se o prompt estiver em 100%**, gere.
-- **Se estiver abaixo**, avise antes de gerar, em uma ou duas linhas, por exemplo: *"Está 60% pronto. Ele pode dar bons resultados, mas daria melhores se completarmos o que falta: <o que falta>. Quer completar?"* Se a pessoa disser não, gere. Se disser sim, continue.
+- **Se estiver abaixo**, não gere ainda. Mande primeiro o aviso, em uma ou duas linhas, e espere a resposta, por exemplo: *"Está 60% pronto. Ele pode dar bons resultados, mas daria melhores se completarmos o que falta: <o que falta>. Quer completar?"* Faça isso mesmo que a pessoa já tenha dito que não precisa do resto, porque ela disse isso sem saber o percentual. Se ela disser não, gere. Se disser sim, continue.
 
 Quando chegar a 100% sem a pessoa pedir, diga que o prompt está completo e gere.
 
