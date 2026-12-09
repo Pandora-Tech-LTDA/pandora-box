@@ -9,8 +9,11 @@ name: Publicar skills
 #   pandora-box-plugin_v<versão>.zip  (o plugin)
 #   pandora-box-plugin_latest.zip      (cópia com nome fixo; link direto em releases/latest/download/pandora-box-plugin_latest.zip)
 #   <skill>.zip                        (skills avulsas; link fixo em releases/latest/download/<skill>.zip)
-# Um push sem mudar a versão atualiza a release dessa versão.
-# A release antiga "skills" (pandora.zip) continua atualizada só para não quebrar links já compartilhados.
+# As releases do repositório são imutáveis: depois de publicada, uma release não aceita
+# novos arquivos e a tag não pode ser reaproveitada. Por isso a release nasce como
+# rascunho, recebe os .zip e só então é publicada. Um push sem mudar a versão não
+# publica nada (o job avisa); para publicar, suba a "version" no plugin.json.
+# A release antiga "skills" (pandora.zip) ficou congelada pela imutabilidade.
 
 on:
   push:
@@ -73,29 +76,21 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           tag="v$VERSAO"
-          if ! gh release view "$tag" >/dev/null 2>&1; then
-            gh release create "$tag" --target "$GITHUB_SHA" --latest \
+          rascunho="$(gh release view "$tag" --json isDraft -q .isDraft 2>/dev/null || echo nenhuma)"
+          if [ "$rascunho" = "false" ]; then
+            echo "::warning::A release $tag já foi publicada e é imutável. Suba a version em skills/.claude-plugin/plugin.json para publicar estas mudanças."
+            exit 0
+          fi
+          if [ "$rascunho" = "nenhuma" ]; then
+            gh release create "$tag" --draft --target "$GITHUB_SHA" \
               --title "Pandora Box plugin v$VERSAO" \
               --notes "pandora-box-plugin_v$VERSAO.zip é o plugin com todas as skills (instale em Personalizar → Plugins → Adicionar → Enviar plugin). Os demais .zip são as skills avulsas. Guia: https://github.com/Pandora-Tech-LTDA/pandora-box/blob/main/guias/como-instalar-skills.md" \
               --generate-notes
           fi
           gh release upload "$tag" dist/*.zip --clobber
-          # remove arquivos que não existem mais (por exemplo, depois de renomear uma skill)
+          # num rascunho que sobrou de uma execução anterior, remove arquivos que não existem mais
           for antigo in $(gh release view "$tag" --json assets -q '.assets[].name'); do
             [ -f "dist/$antigo" ] || gh release delete-asset "$tag" "$antigo" -y
           done
-
-      - name: Atualizar a release antiga "skills" (links já compartilhados)
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if gh release view skills >/dev/null 2>&1; then
-            mkdir -p legado
-            cp dist/*.zip legado/
-            mv "legado/pandora-box-plugin_v$VERSAO.zip" legado/pandora.zip
-            rm legado/pandora-box-plugin_latest.zip
-            gh release upload skills legado/*.zip --clobber
-            gh release edit skills --latest=false \
-              --title "Links antigos (use a versão mais recente)" \
-              --notes "Esta release existe só para não quebrar links antigos. A versão mais recente do plugin está em https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest"
-          fi
+          # publicar congela a release: tudo precisa estar enviado antes deste passo
+          gh release edit "$tag" --draft=false --latest
