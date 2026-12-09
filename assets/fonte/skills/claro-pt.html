@@ -1,0 +1,23 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Banner /pandora:claro</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;600;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet"><style>
+:root{--noite:#0E0B22;--ultra:#4B0FD6;--el:#6E1DF0;--medio:#9B5CF5;--lilas:#C9A6E8;--nevoa:#EEE9F7;--papel:#F7F5FB}
+*{margin:0;box-sizing:border-box}
+body{width:1280px;height:440px}
+.fx{position:relative;width:1280px;height:440px;overflow:hidden;font-family:Inter,sans-serif;color:var(--papel);--mk:rgba(201,166,232,.5)}
+.fx.el{background:var(--el);--mk:rgba(27,20,70,.85)}
+.fx.noite{background:var(--noite)}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.grain{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:overlay;opacity:.5;z-index:3;pointer-events:none}
+svg.campos{position:absolute;left:0;top:0;z-index:1}
+.content{position:absolute;z-index:2;display:flex;flex-direction:column}
+.logo{height:28px;width:auto;align-self:flex-start}
+.seal{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;padding:7px 15px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);font-size:13.5px;font-weight:500}
+.seal i{width:5px;height:5px;border-radius:50%;background:var(--papel)}
+.noite .seal i{background:var(--lilas)}
+h1{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;letter-spacing:-.045em;line-height:1.02;text-wrap:balance}
+h1 .cmd{display:block;font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500;letter-spacing:-.04em;margin-bottom:6px}
+.mk{background-image:linear-gradient(var(--mk),var(--mk));background-repeat:no-repeat;background-size:calc(100% + .16em) .36em;background-position:-.08em 88%;white-space:nowrap;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+p.sub{color:var(--nevoa);line-height:1.55}
+.noite p.sub{color:#CFC6E6}
+.rule{display:flex;justify-content:space-between;border-top:1px solid rgba(247,245,251,.22);padding-top:12px;font-size:12.5px;color:rgba(247,245,251,.72)}
+.icone{position:absolute;z-index:2;display:flex;align-items:center;justify-content:center;background:var(--el);border-radius:28px}
+</style></head><body><div class="fx noite" id="peca"><img class="bg" src="../marca/feixe.jpg" alt="" style="object-position:50% 30%"><div class="icone" style="right:150px;top:150px;width:120px;height:120px"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#F7F5FB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M13 8H7"/><path d="M17 12H7"/></svg></div><div class="content" style="left:64px;top:52px;bottom:40px;width:1152px"><img class="logo" src="../marca/pandora-logo-horizontal-invertida.svg" alt="Pandora"><span class="seal" style="margin-top:30px"><i></i>/pandora:prompt · Pandora Box</span><h1 style="margin-top:20px;font-size:40px;font-weight:600;letter-spacing:-.035em;max-width:760px"><span class="cmd" style="font-size:44px">/pandora:claro</span>Um prompt <span class="mk">claro</span>, conversando.</h1><p class="sub" style="margin-top:16px;font-size:17px;max-width:560px">Uma pergunta por vez, com o progresso e o que falta à vista. No fim, o prompt pronto para colar num chat novo.</p><div class="rule" style="margin-top:auto"><span>©2026 Pandora Tech</span><span>pandora-box/skills/prompt/claro</span></div></div><img class="grain" src="../marca/grao.jpg" alt=""></div></body></html>

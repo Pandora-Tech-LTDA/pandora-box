@@ -32,7 +32,7 @@ Saídas: `banner.png`, `banner-en.png`, `banner-sync.png`, `banner-sync-en.png` 
 ## Para um produto ou skill nova
 
 - Produto: adicione uma entrada em `PECAS` com `banner_eletrico(...)`, trocando selo, comando, título (uma palavra em `<span class="mk">`), texto e rodapé.
-- Skill: adicione a skill em `SKILLS` (título e texto em PT e EN) e o ícone em `ICONES` (Lucide 0.460.0, só os elementos internos do SVG).
+- Skill: adicione a skill em `SKILLS` (título e texto em PT e EN) e o ícone em `ICONES` (Lucide 0.460.0, só os elementos internos do SVG). Se ela não for da família `/pandora:sync`, registre também o selo em `FAMILIA` e a pasta em `PASTA`.
 
 ## Card social (Open Graph)
 

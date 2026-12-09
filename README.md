@@ -6,8 +6,8 @@
 
 ## Crie projetos com IA com mais confiança
 
-<b> ✅ Você responde às perguntas;</b> o Pandora Box extrai o que você sabe e <b>transforma em documentação</b> para o desenvolvimento.
-Durante a conversa, você <i>vê nascer o glossário, as decisões e a spec do projeto</i>, prontos para guiar a IA que vai construir.
+<b> ✅ Você responde às perguntas;</b> a IA organiza o que você sabe, seja num <b>prompt pronto para usar</b>, seja na <b>documentação de um projeto inteiro</b>.
+Durante a conversa, você <i>vê nascer o prompt, ou o glossário, as decisões e a spec do projeto</i>, prontos para guiar a IA que vai construir.
 
 <sub>A caixa de conhecimento aberto da Pandora: skills, guias e prompts para trabalhar com IA com critério, do primeiro passo ao uso avançado. Em breve, MCPs.</sub>
 
@@ -77,6 +77,18 @@ Cada skill tem uma página com o que é, quando usar, como usar e o que esperar:
 
 [Conhecer o /pandora:sync ↗](skills/sync/) · [Instalar](#instalação)
 
+### `/pandora:claro`
+
+**Uma conversa curta para montar um prompt excelente pelo método CLARO: Contexto, Limites, Ação, Referências e Output.**
+
+Você escreve o pedido do jeito que escreveria hoje. A IA imagina como seria o prompt ideal para ele e pergunta, uma coisa por vez, o que falta, explicando por que cada informação importa. A cada rodada você vê o que mudou no prompt, o percentual de progresso e o que ainda falta. Se preferir, diga "complete pra mim": a IA sugere e só usa depois que você confirmar. No fim, você leva o prompt pronto para colar num chat novo.
+
+A diferença para o `/pandora:sync`: lá as perguntas são abertas e o resultado é um projeto documentado. Aqui as perguntas encaixam as respostas num framework, e o resultado é só o prompt.
+
+| Skill | O que faz | Situação |
+|---|---|---|
+| [`/pandora:claro`](skills/prompt/claro/) | Monta um prompt pelo método CLARO, mostrando o progresso e o que falta | v0.1, em teste |
+
 ---
 
 ## Instalação
@@ -131,7 +143,7 @@ Se a sua versão do Claude Code não aceitar esse comando, use os dois passos:
 /plugin install pandora@pandora-box
 ```
 
-As skills aparecem com o nome do plugin na frente: `/pandora:sync-me`, `/pandora:sync-docs`, `/pandora:sync-spec`, `/pandora:sync-mva` e `/pandora:syncdb`.
+As skills aparecem com o nome do plugin na frente: `/pandora:sync-me`, `/pandora:sync-docs`, `/pandora:sync-spec`, `/pandora:sync-mva`, `/pandora:syncdb` e `/pandora:claro`.
 
 </details>
 
@@ -141,9 +153,9 @@ As skills aparecem com o nome do plugin na frente: `/pandora:sync-me`, `/pandora
 O Codex lê skills no formato Agent Skills. Segundo a [documentação do Codex](https://developers.openai.com/codex/skills), as skills do usuário ficam em `~/.agents/skills/` e as de um projeto em `.agents/skills/` na raiz do repositório. Abra o Codex, copie o prompt e cole no chat:
 
 ```text
-Instale para mim as skills da família "sync" do repositório público https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, pasta skills/sync).
+Instale para mim as skills do repositório público https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, pasta skills).
 
-Cada subpasta de skills/sync que tem um arquivo SKILL.md é uma skill.
+Dentro de skills, cada família de skills é uma subpasta (como sync e prompt). Cada subpasta de uma família que tem um arquivo SKILL.md é uma skill. Ignore a pasta _modelo.
 
 Copie cada uma dessas subpastas, inteira, para ~/.agents/skills/<nome-da-subpasta>/. Se alguma já existir, me pergunte antes de substituir.
 
@@ -162,9 +174,9 @@ O Codex detecta skills novas sozinho. Se alguma não aparecer, reinicie.
 Segundo o [guia do padrão Agent Skills](https://agentskills.io/skill-creation/quickstart), o VS Code procura skills em `.agents/skills/` na raiz do projeto. Abra a pasta do projeto, abra o chat do Copilot em **modo agente**, copie o prompt e cole:
 
 ```text
-Instale para mim as skills da família "sync" do repositório público https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, pasta skills/sync).
+Instale para mim as skills do repositório público https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, pasta skills).
 
-Cada subpasta de skills/sync que tem um arquivo SKILL.md é uma skill.
+Dentro de skills, cada família de skills é uma subpasta (como sync e prompt). Cada subpasta de uma família que tem um arquivo SKILL.md é uma skill. Ignore a pasta _modelo.
 
 Copie cada uma dessas subpastas, inteira, para .agents/skills/<nome-da-subpasta>/, na raiz deste projeto. Se alguma já existir, me pergunte antes de substituir.
 
@@ -236,8 +248,8 @@ O `/pandora:sync-spec` também aproveita ideias de `to-spec` (Matt Pocock, MIT),
 
 ## Build projects with AI with more confidence
 
-You answer the questions; Pandora Box draws out what you know and turns it into documentation for development.<br>
-During the conversation, you watch the glossary, the decisions and the project spec take shape, ready to guide the AI that will build it.
+You answer the questions; the AI organizes what you know, either into a prompt ready to use or into the documentation of a whole project.<br>
+During the conversation, you watch the prompt, or the glossary, the decisions and the project spec, take shape, ready to guide the AI that will build it.
 
 [![Download the latest plugin version](https://img.shields.io/github/v/release/Pandora-Tech-LTDA/pandora-box?label=%E2%AC%87%20download%20the%20latest%20version&style=for-the-badge&color=7024AE)](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip)<br>
 <sub>A single file with every skill. [How to install](#installation) · [All versions](https://github.com/Pandora-Tech-LTDA/pandora-box/releases)</sub>
@@ -292,6 +304,18 @@ Each skill has its own page with what it is, when to use it, how to use it and w
 
 [Learn about /pandora:sync ↗](skills/sync/README.md#english)
 
+#### `/pandora:claro`
+
+**A short conversation to build an excellent prompt with the CLARO method: Context, Limits, Action, References and Output.**
+
+You write the request the way you would today. The AI pictures the ideal prompt for it and asks, one thing at a time, what is missing, explaining why each piece matters. Each round shows what changed in the prompt, the progress percentage and what is still missing. If you prefer, say "complete for me": the AI suggests and only uses it after you confirm. At the end you take away a prompt ready to paste into a new chat.
+
+The difference from `/pandora:sync`: there the questions are open and the result is a documented project. Here the questions fit your answers into a framework, and the result is just the prompt.
+
+| Skill | What it does | Status |
+|---|---|---|
+| [`/pandora:claro`](skills/prompt/claro/README.md#english) | Builds a prompt with the CLARO method, showing progress and what is missing | v0.1, testing |
+
 ### Installation
 
 The skills follow the open [Agent Skills](https://agentskills.io) format and work in Claude and other compatible agents. They are written for Claude; on other platforms the format is compatible, but behavior has not been validated yet.
@@ -344,7 +368,7 @@ If your Claude Code version doesn't accept that command, use the two steps:
 /plugin install pandora@pandora-box
 ```
 
-The skills show up with the plugin name in front: `/pandora:sync-me`, `/pandora:sync-docs`, `/pandora:sync-spec`, `/pandora:sync-mva` and `/pandora:syncdb`.
+The skills show up with the plugin name in front: `/pandora:sync-me`, `/pandora:sync-docs`, `/pandora:sync-spec`, `/pandora:sync-mva`, `/pandora:syncdb` and `/pandora:claro`.
 
 </details>
 
@@ -354,9 +378,9 @@ The skills show up with the plugin name in front: `/pandora:sync-me`, `/pandora:
 Codex reads skills in the Agent Skills format. According to the [Codex documentation](https://developers.openai.com/codex/skills), user skills live in `~/.agents/skills/` and project skills in `.agents/skills/` at the repository root. Open Codex, copy the prompt and paste it into the chat:
 
 ```text
-Install the "sync" skill family from the public repository https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, folder skills/sync).
+Install the skills from the public repository https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, folder skills).
 
-Each subfolder of skills/sync that contains a SKILL.md file is a skill.
+Inside skills, each skill family is a subfolder (such as sync and prompt). Each subfolder of a family that contains a SKILL.md file is a skill. Ignore the _modelo folder.
 
 Copy each of these subfolders, in full, to ~/.agents/skills/<subfolder-name>/. If any already exists, ask me before replacing it.
 
@@ -375,9 +399,9 @@ Codex picks up new skills automatically. If one doesn't show up, restart it.
 According to the [Agent Skills quickstart](https://agentskills.io/skill-creation/quickstart), VS Code looks for skills in `.agents/skills/` at the project root. Open the project folder, open the Copilot chat in **agent mode**, copy the prompt and paste it:
 
 ```text
-Install the "sync" skill family from the public repository https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, folder skills/sync).
+Install the skills from the public repository https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, folder skills).
 
-Each subfolder of skills/sync that contains a SKILL.md file is a skill.
+Inside skills, each skill family is a subfolder (such as sync and prompt). Each subfolder of a family that contains a SKILL.md file is a skill. Ignore the _modelo folder.
 
 Copy each of these subfolders, in full, to .agents/skills/<subfolder-name>/, at the root of this project. If any already exists, ask me before replacing it.
 
