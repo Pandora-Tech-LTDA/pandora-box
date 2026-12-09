@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Pandora Box. Abra a caixa. O conhecimento se espalha. Skills, MCPs, guias e prompts para qualquer pessoa usar. Ao lado, um cubo isométrico aberto, com pontos de luz subindo da caixa; no fundo dela, um ponto branco: a esperança." width="100%">
+<img src="assets/banner.png" alt="Pandora Box. Abra a caixa. O conhecimento se espalha. Skills, MCPs, guias e prompts para qualquer pessoa usar. Fundo roxo elétrico com o contorno do hexágono da Pandora na borda direita." width="100%">
 
 <br>
 
@@ -224,7 +224,7 @@ Encontrou um erro, tem uma dúvida ou quer sugerir um conteúdo? Abra uma [issue
 
 <div align="center">
 
-<img src="assets/banner-en.png" alt="Pandora Box. Open the box. Let knowledge spread. Skills, MCPs, guides and prompts for anyone to use. Beside it, an open isometric cube with points of light rising from it; at the bottom of the box, a white dot: hope." width="100%">
+<img src="assets/banner-en.png" alt="Pandora Box. Open the box. Let knowledge spread. Skills, MCPs, guides and prompts for anyone to use. Electric purple background with the outline of the Pandora hexagon on the right edge." width="100%">
 
 **English** · [Português](#por-que-pandora-box)
 
