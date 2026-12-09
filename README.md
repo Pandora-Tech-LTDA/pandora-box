@@ -6,8 +6,8 @@
 
 ## Crie projetos com IA com mais confiança
 
-<b> ✅ Você responde às perguntas;</b> o Pandora Box extrai o que você sabe e <b>transforma em documentação</b> para o desenvolvimento.
-Durante a conversa, você <i>vê nascer o glossário, as decisões e a spec do projeto</i>, prontos para guiar a IA que vai construir.
+<b> ✅ Você responde às perguntas;</b> a IA organiza o que você sabe, seja num <b>prompt pronto para usar</b>, seja na <b>documentação de um projeto inteiro</b>.
+Durante a conversa, você <i>vê nascer o prompt, ou o glossário, as decisões e a spec do projeto</i>, prontos para guiar a IA que vai construir.
 
 <sub>A caixa de conhecimento aberto da Pandora: skills, guias e prompts para trabalhar com IA com critério, do primeiro passo ao uso avançado. Em breve, MCPs.</sub>
 
@@ -248,8 +248,8 @@ O `/pandora:sync-spec` também aproveita ideias de `to-spec` (Matt Pocock, MIT),
 
 ## Build projects with AI with more confidence
 
-You answer the questions; Pandora Box draws out what you know and turns it into documentation for development.<br>
-During the conversation, you watch the glossary, the decisions and the project spec take shape, ready to guide the AI that will build it.
+You answer the questions; the AI organizes what you know, either into a prompt ready to use or into the documentation of a whole project.<br>
+During the conversation, you watch the prompt, or the glossary, the decisions and the project spec, take shape, ready to guide the AI that will build it.
 
 [![Download the latest plugin version](https://img.shields.io/github/v/release/Pandora-Tech-LTDA/pandora-box?label=%E2%AC%87%20download%20the%20latest%20version&style=for-the-badge&color=7024AE)](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip)<br>
 <sub>A single file with every skill. [How to install](#installation) · [All versions](https://github.com/Pandora-Tech-LTDA/pandora-box/releases)</sub>
