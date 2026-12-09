@@ -32,13 +32,14 @@
 
 <main class="ds-container">
   <section class="ds-section ds-stack">
-    <span class="ds-badge ds-badge--accent">Pandora DS v1</span>
-    <h1>Um padrão visual simples para experimentos.</h1>
+    <span class="ds-badge ds-badge--accent">Pandora DS v2</span>
+    <h1 class="ds-hero">Um padrão visual <em>simples</em> para experimentos.</h1>
     <p style="max-width:640px">Tokens, temas e componentes básicos para a IA de código montar telas legíveis, com bom contraste e coerentes entre si, mesmo sem um design system próprio.</p>
     <div class="ds-row">
       <button class="ds-btn ds-btn--primary">Ação principal</button>
       <button class="ds-btn ds-btn--secondary">Secundária</button>
       <button class="ds-btn ds-btn--ghost">Discreta</button>
+      <button class="ds-btn ds-btn--brand">Conversão</button>
       <button class="ds-btn ds-btn--primary" disabled>Desabilitada</button>
     </div>
   </section>
@@ -100,7 +101,7 @@
 </main>
 
 <script>
-  const nomes = ["bg","surface","text","text-2","muted","border","accent","link","success","danger","warning"];
+  const nomes = ["bg","surface","text","text-2","muted","border","primary","accent","link","success","danger","warning"];
   const tema = document.getElementById("tema");
   function desenhar() {
     const css = getComputedStyle(document.documentElement);

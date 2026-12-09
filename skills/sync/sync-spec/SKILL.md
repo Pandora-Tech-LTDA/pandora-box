@@ -113,14 +113,14 @@ Para a spec não depender da estética do modelo, ela **sempre** traz um padrão
 Se não conseguir abrir o link, use este resumo do Pandora Claro:
 
 ```markdown
-### Padrão visual: Pandora DS v1, tema Pandora Claro
+### Padrão visual: Pandora DS v2, tema Pandora Claro
 
-- Folha de estilo: https://cdn.jsdelivr.net/gh/Pandora-Tech-LTDA/pandora-box@3d9b720cdc7b742ddd9068431e2b982aa410cbb1/design-system/pandora.css com <html data-theme="claro">.
-- Fontes: Instrument Sans 600 nos títulos; Inter 400/500 no texto. Texto 14px; títulos 18, 24 e 32px; campos de formulário 16px.
-- Cores: fundo #FFFFFF · superfície #F6F4F8 · texto #161018 · secundário #4B4453 · apagado #6B6473 · borda #E3DFE8.
-- Destaque: #7024AE (texto branco), só em ação principal, foco, item ativo e link (#6A1FA6).
-- Situação: sucesso #14743A · perigo #B42328 · atenção #8A5A00, sempre com texto.
-- Forma: cantos de 4, 6 e 8px; bordas de 1px; sem sombras nem degradês. Espaço em múltiplos de 4px.
+- Folha de estilo: https://cdn.jsdelivr.net/gh/Pandora-Tech-LTDA/pandora-box@66c71d862d5d418e69f9a03c2bc1f6d3f40246d4/design-system/pandora.css com <html data-theme="claro">.
+- Fontes: Plus Jakarta Sans 600 nos títulos; Inter 400/500 no texto. Corpo 13,5px; títulos 15, 21 e 28px (principal até 44px); campos de formulário 16px.
+- Cores: fundo #F1EFF2 · superfície #FFFFFF · texto #161018 · secundário #4A444C · apagado #59535B · fio #D5D2D7 · borda de campo #8D8695.
+- Botão principal: pílula em tinta #161018 (texto branco). Destaque #7024AE só como estado (ativo, seleção, foco #A855F7) e link #6A1FA6.
+- Situação: sucesso #14743A · perigo #B91C1C · atenção #8A5A00, sempre com texto; avisos com fio de 2px.
+- Forma: pílula em botões e selos; 10px em campos; 16px em cartões; modal e tabelas retos; fios de 1px; sem sombras nem degradês. Espaço em múltiplos de 4px.
 - Acessibilidade: contraste WCAG AA; foco visível; tela de 390px sem rolagem lateral; estados de carregando, vazio, erro e sucesso.
 ```
 
