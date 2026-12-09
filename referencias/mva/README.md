@@ -58,11 +58,7 @@ Em vez de começar pela ferramenta ou pela integração, o MVA começa pela **do
 ## Base de trabalho
 
 - [Visão geral da metodologia](docs/00-visao-geral.md)
-- [Playbook de consultoria](playbook/README.md)
-- [Aplicações da metodologia](applications/README.md)
 - [Templates](templates/README.md)
-- [Referências e fundamentação](references/README.md)
-- [Decisões metodológicas](decisions/README.md)
 - [Snapshot do whitepaper v0.1](docs/whitepaper-v0.1.md)
 
 ---
