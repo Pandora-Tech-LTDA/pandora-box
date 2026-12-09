@@ -77,6 +77,18 @@ Cada skill tem uma página com o que é, quando usar, como usar e o que esperar:
 
 [Conhecer o /pandora:sync ↗](skills/sync/) · [Instalar](#instalação)
 
+### `/pandora:claro`
+
+**Uma conversa curta para montar um prompt excelente pelo método CLARO: Contexto, Limites, Ação, Referências e Output.**
+
+Você escreve o pedido do jeito que escreveria hoje. A IA imagina como seria o prompt ideal para ele e pergunta, uma coisa por vez, o que falta, explicando por que cada informação importa. A cada rodada você vê o que mudou no prompt, o percentual de progresso e o que ainda falta. Se preferir, diga "complete pra mim": a IA sugere e só usa depois que você confirmar. No fim, você leva o prompt pronto para colar num chat novo.
+
+A diferença para o `/pandora:sync`: lá as perguntas são abertas e o resultado é um projeto documentado. Aqui as perguntas encaixam as respostas num framework, e o resultado é só o prompt.
+
+| Skill | O que faz | Situação |
+|---|---|---|
+| [`/pandora:claro`](skills/prompt/claro/) | Monta um prompt pelo método CLARO, mostrando o progresso e o que falta | v0.1, em teste |
+
 ---
 
 ## Instalação
@@ -131,7 +143,7 @@ Se a sua versão do Claude Code não aceitar esse comando, use os dois passos:
 /plugin install pandora@pandora-box
 ```
 
-As skills aparecem com o nome do plugin na frente: `/pandora:sync-me`, `/pandora:sync-docs`, `/pandora:sync-spec`, `/pandora:sync-mva` e `/pandora:syncdb`.
+As skills aparecem com o nome do plugin na frente: `/pandora:sync-me`, `/pandora:sync-docs`, `/pandora:sync-spec`, `/pandora:sync-mva`, `/pandora:syncdb` e `/pandora:claro`.
 
 </details>
 
@@ -292,6 +304,18 @@ Each skill has its own page with what it is, when to use it, how to use it and w
 
 [Learn about /pandora:sync ↗](skills/sync/README.md#english)
 
+#### `/pandora:claro`
+
+**A short conversation to build an excellent prompt with the CLARO method: Context, Limits, Action, References and Output.**
+
+You write the request the way you would today. The AI pictures the ideal prompt for it and asks, one thing at a time, what is missing, explaining why each piece matters. Each round shows what changed in the prompt, the progress percentage and what is still missing. If you prefer, say "complete for me": the AI suggests and only uses it after you confirm. At the end you take away a prompt ready to paste into a new chat.
+
+The difference from `/pandora:sync`: there the questions are open and the result is a documented project. Here the questions fit your answers into a framework, and the result is just the prompt.
+
+| Skill | What it does | Status |
+|---|---|---|
+| [`/pandora:claro`](skills/prompt/claro/README.md#english) | Builds a prompt with the CLARO method, showing progress and what is missing | v0.1, testing |
+
 ### Installation
 
 The skills follow the open [Agent Skills](https://agentskills.io) format and work in Claude and other compatible agents. They are written for Claude; on other platforms the format is compatible, but behavior has not been validated yet.
@@ -344,7 +368,7 @@ If your Claude Code version doesn't accept that command, use the two steps:
 /plugin install pandora@pandora-box
 ```
 
-The skills show up with the plugin name in front: `/pandora:sync-me`, `/pandora:sync-docs`, `/pandora:sync-spec`, `/pandora:sync-mva` and `/pandora:syncdb`.
+The skills show up with the plugin name in front: `/pandora:sync-me`, `/pandora:sync-docs`, `/pandora:sync-spec`, `/pandora:sync-mva`, `/pandora:syncdb` and `/pandora:claro`.
 
 </details>
 

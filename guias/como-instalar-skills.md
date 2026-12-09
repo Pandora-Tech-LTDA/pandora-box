@@ -22,9 +22,9 @@ Todos os arquivos ficam em [Skills da Pandora Box](https://github.com/Pandora-Te
 | Arquivo | Para quê |
 |---|---|
 | [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip) | **Plugin com todas as skills.** Um arquivo só, para Claude.ai, Cowork e Claude Code |
-| [sync-me.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-me.zip) · [sync-docs.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-docs.zip) · [sync-spec.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-spec.zip) · [sync-mva.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-mva.zip) · [syncdb.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/syncdb.zip) | Skills avulsas, para instalar só uma ou usar em outros agentes |
+| [sync-me.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-me.zip) · [sync-docs.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-docs.zip) · [sync-spec.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-spec.zip) · [sync-mva.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-mva.zip) · [syncdb.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/syncdb.zip) · [claro.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/claro.zip) | Skills avulsas, para instalar só uma ou usar em outros agentes |
 
-> **Situação.** As cinco skills da família `/pandora:sync` estão publicadas e em teste (`sync-me` na versão 0.3, as demais na 0.1).
+> **Situação.** As cinco skills da família `/pandora:sync` estão publicadas e em teste (`sync-me` na versão 0.3, as demais na 0.1). O `/pandora:claro` também está em teste, na versão 0.1.
 
 ## Depois de instalar
 
@@ -74,9 +74,9 @@ All files are on [Pandora Box Skills](https://github.com/Pandora-Tech-LTDA/pando
 | File | Purpose |
 |---|---|
 | [pandora-box-plugin_latest.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip) | **Plugin with every skill.** A single file for Claude.ai, Cowork and Claude Code |
-| [sync-me.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-me.zip) · [sync-docs.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-docs.zip) · [sync-spec.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-spec.zip) · [sync-mva.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-mva.zip) · [syncdb.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/syncdb.zip) | Individual skills, to install just one or use with other agents |
+| [sync-me.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-me.zip) · [sync-docs.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-docs.zip) · [sync-spec.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-spec.zip) · [sync-mva.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/sync-mva.zip) · [syncdb.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/syncdb.zip) · [claro.zip](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/claro.zip) | Individual skills, to install just one or use with other agents |
 
-> **Status.** All five `/pandora:sync` skills are published and in testing (`sync-me` at version 0.3, the others at 0.1).
+> **Status.** All five `/pandora:sync` skills are published and in testing (`sync-me` at version 0.3, the others at 0.1). `/pandora:claro` is also in testing, at version 0.1.
 
 ## After installing
 

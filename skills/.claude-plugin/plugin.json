@@ -1,13 +1,13 @@
 {
   "name": "pandora",
   "displayName": "Pandora Box",
-  "version": "0.3.5",
-  "description": "Skills abertas da Pandora para trabalhar com IA com critério. Família /pandora:sync: entrevistas que transformam uma ideia em projeto documentado e, depois, numa spec para uma IA de código construir ou num MVA para testar (sync-me, sync-docs, sync-spec, sync-mva, syncdb).",
+  "version": "0.4.0",
+  "description": "Skills abertas da Pandora para trabalhar com IA com critério. Família /pandora:sync: entrevistas que transformam uma ideia em projeto documentado e, depois, numa spec para uma IA de código construir ou num MVA para testar (sync-me, sync-docs, sync-spec, sync-mva, syncdb). /pandora:claro: monta um prompt excelente pelo método CLARO, conversando.",
   "author": { "name": "Pandora Tech", "url": "https://github.com/Pandora-Tech-LTDA" },
   "homepage": "https://github.com/Pandora-Tech-LTDA/pandora-box",
   "repository": "https://github.com/Pandora-Tech-LTDA/pandora-box",
   "license": "MIT",
-  "keywords": ["entrevista", "planejamento", "spec", "requisitos", "mva", "automação", "dados sintéticos", "agentes", "pandora"],
+  "keywords": ["prompt", "claro", "entrevista", "planejamento", "spec", "requisitos", "mva", "automação", "dados sintéticos", "agentes", "pandora"],
   "icon": "./icon.png",
-  "skills": ["./sync"]
+  "skills": ["./sync", "./prompt"]
 }
