@@ -6,7 +6,7 @@ Sugestões e correções são bem-vindas. A Pandora Box é a base de conheciment
 
 ## Formas de contribuir
 
-- **Encontrou um erro ou tem uma dúvida?** Abra uma [issue](../../issues/new/choose).
+- **Encontrou um erro ou tem uma dúvida?** Abra uma [issue](https://github.com/Pandora-Tech-LTDA/pandora-box/issues/new/choose).
 - **Quer sugerir um conteúdo?** Abra uma issue do tipo "Sugestão de conteúdo".
 - **Quer corrigir algo?** Faça um fork, edite e abra um pull request.
 
@@ -39,7 +39,7 @@ Use sempre `.env.example`, com os campos vazios.
 
 Suggestions and fixes are welcome. Pandora Box is Pandora Tech's open knowledge base, maintained by the Pandora team.
 
-- **Found a mistake or have a question?** Open an [issue](../../issues/new/choose).
+- **Found a mistake or have a question?** Open an [issue](https://github.com/Pandora-Tech-LTDA/pandora-box/issues/new/choose).
 - **Want to fix something?** Fork, edit and open a pull request.
 - **Conventions:** Brazilian Portuguese first, English below on main pages; short sentences, no emoji; `kebab-case` file names; update the folder's `README.md` index; skills live in `skills/<family>/<skill>/SKILL.md` with a `README.md` page.
 - **Security:** this repository is public. Never commit API keys, tokens, passwords, `.env` files, customer data or personal information. Use `.env.example` with empty values.
