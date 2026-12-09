@@ -1,6 +1,6 @@
 # O que criar com o plugin
 
-O plugin **pandora** não constrói o projeto por você. Ele entrevista você até o projeto estar claro e entrega a documentação que uma IA (ou uma pessoa) precisa para construir com segurança. A pergunta certa para começar é: **o que eu quero no fim?**
+O plugin **pandora** não constrói o projeto por você. Ele entrevista você até o projeto estar claro e entrega a documentação que uma IA (ou uma pessoa) precisa para construir com segurança. Para pedidos do dia a dia, ele também ajuda a montar um prompt completo antes de você mandar para a IA. A pergunta certa para começar é: **o que eu quero no fim?**
 
 ## Escolha pelo resultado
 
