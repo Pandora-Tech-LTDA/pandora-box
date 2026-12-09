@@ -83,7 +83,7 @@ Quando a pessoa usar o atalho:
 2. Mostre a proposta já redigida como vai ficar no prompt e pergunte se é isso, se quer ajustar ou se prefere responder por conta própria.
 3. Só depois da confirmação o texto entra no prompt. Se ela pediu "o resto", siga para o próximo bloco que falta, um por vez, do mesmo jeito.
 
-As rodadas de "complete pra mim" mantêm o formato da seção 3: progresso, o que mudou, o que falta e, no lugar da pergunta, a proposta.
+As rodadas de "complete pra mim" mantêm o formato da seção 3: progresso, o que mudou, o que falta e, no lugar da pergunta, a proposta, com o título **Proposta (ainda não entrou no prompt)**. A proposta nunca aparece em "O que mudou no prompt" e não conta no percentual até a pessoa confirmar.
 
 ### 5. Encerrar
 
