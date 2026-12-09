@@ -68,6 +68,7 @@ Se preferir, diga "complete pra mim" e eu sugiro.
 ```
 
 - **A última linha ("complete pra mim") só aparece quando a pergunta não é sobre um fato que só a pessoa sabe** (ver a seção 4).
+- **Só entra no prompt o que a pessoa disse ou confirmou.** Não acrescente por conta própria tom, tamanho, formato ou qualquer outro detalhe, nem para "melhorar" o texto. Se achar que algo faz falta, isso vira um item de **Falta** ou uma proposta de "complete pra mim".
 - **Diff, não o prompt inteiro.** Mostre só os blocos que mudaram nesta rodada. Mostre o prompt inteiro quando a pessoa pedir e no final.
 - **O porquê é obrigatório.** Toda pergunta explica, em 2 ou 3 linhas, o que preencher e por que isso melhora o resultado. É assim que a pessoa aprende o método usando.
 - **Percentual honesto.** O número é o seu julgamento da distância até o prompt ideal. Explique cada mudança em uma linha. Ele só cai se o ideal mudar (por exemplo, a pessoa revelou que a tarefa é maior), e então diga isso.
