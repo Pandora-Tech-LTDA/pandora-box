@@ -10,6 +10,7 @@ O plugin **pandora** não constrói o projeto por você. Ele entrevista você at
 | **Um produto com telas** para uma IA de código construir | Um app interno de agendamento · um painel de acompanhamento · um portal de cadastro de clientes · o MVP de um SaaS | `/pandora:sync-docs` → `/pandora:sync-spec` |
 | **Pensar melhor uma ideia** antes de decidir qualquer coisa | "Vale a pena automatizar isso?" · "Esse plano fica de pé?" · comparar dois caminhos | `/pandora:sync-me` |
 | **Dados de teste** sem expor dados reais | Uma planilha fictícia de funcionários, vendas ou atendimentos, a partir de um exemplo | `/pandora:syncdb` |
+| **Um prompt melhor** para pedir algo a uma IA | Um e-mail para clientes · o resumo de uma reunião · uma análise de planilha · as instruções de um projeto no Claude ou no ChatGPT | `/pandora:claro` |
 
 Na dúvida entre automação e produto: se o valor está no **resultado** (um alerta, uma análise, um documento), comece por um MVA. Se o valor está na **experiência de uso** (telas, cadastro, fluxo), vá para a spec. Quando for os dois, faça o MVA primeiro e a spec depois.
 
@@ -20,6 +21,7 @@ Na dúvida entre automação e produto: se o valor está no **resultado** (um al
 - **`/pandora:sync-mva`:** o pacote do MVA: as instruções do agente com casos de teste, os documentos e dados de referência e um manual para montar o agente.
 - **`/pandora:syncdb`:** os dados em CSV ou Markdown, com um dicionário de dados.
 - **`/pandora:sync-me`:** um resumo no chat, sem arquivos: a visão, as decisões, onde você discordou e o que ficou em aberto.
+- **`/pandora:claro`:** o prompt completo, organizado em Contexto, Limites, Ação, Referências e Output, pronto para colar num chat novo.
 
 ## Para ir melhor
 

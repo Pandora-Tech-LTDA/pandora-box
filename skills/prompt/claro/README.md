@@ -1,3 +1,5 @@
+<img src="../../../assets/banners/claro-pt.webp" alt="/pandora:claro. Um prompt claro, conversando." width="100%">
+
 # /pandora:claro
 
 **Português** · [English](#english)
@@ -65,6 +67,8 @@ Método CLARO, ©2026 Pandora Tech LTDA.
 ---
 
 <a id="english"></a>
+
+<img src="../../../assets/banners/claro-en.webp" alt="/pandora:claro. A clear prompt, by talking." width="100%">
 
 # /pandora:claro
 

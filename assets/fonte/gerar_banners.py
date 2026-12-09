@@ -107,7 +107,7 @@ def banner_skill(skill, selo, titulo, texto, icone):
              f'<h1 style="margin-top:20px;font-size:40px;font-weight:600;letter-spacing:-.035em;max-width:760px">'
              f'<span class="cmd" style="font-size:44px">/pandora:{skill}</span>{titulo}</h1>'
              f'<p class="sub" style="margin-top:16px;font-size:17px;max-width:560px">{texto}</p>'
-             f'<div class="rule" style="margin-top:auto"><span>©2026 Pandora Tech</span><span>pandora-box/skills/sync/{skill}</span></div>'
+             f'<div class="rule" style="margin-top:auto"><span>©2026 Pandora Tech</span><span>pandora-box/skills/{PASTA.get(skill, 'sync')}/{skill}</span></div>'
              f'</div>')
     return pagina(w, h, "noite", corpo, f"Banner /pandora:{skill}")
 
@@ -118,6 +118,7 @@ ICONES = {
     "sync-docs": '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',
     "sync-spec": '<rect width="18" height="7" x="3" y="3" rx="1"/><rect width="9" height="7" x="3" y="14" rx="1"/><rect width="5" height="7" x="16" y="14" rx="1"/>',
     "sync-mva": '<path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/>',
+    "claro": '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M13 8H7"/><path d="M17 12H7"/>',
     "syncdb": '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/>',
 }
 
@@ -143,7 +144,15 @@ SKILLS = {
         "pt": ('Dados de teste sem expor <span class="mk">ninguém</span>.', "Bases sintéticas em CSV ou Markdown, com a mesma estrutura dos dados reais."),
         "en": ('Test data without exposing <span class="mk">anyone</span>.', "Synthetic datasets in CSV or Markdown, with the same structure as the real data."),
     },
+    "claro": {
+        "pt": ('Um prompt <span class="mk">claro</span>, conversando.', "Uma pergunta por vez, com o progresso e o que falta à vista. No fim, o prompt pronto para colar num chat novo."),
+        "en": ('A <span class="mk">clear</span> prompt, by talking.', "One question at a time, with progress and what is missing in view. At the end, a prompt ready for a new chat."),
+    },
 }
+
+# Família de cada skill, para o selo do banner. Sem entrada: /pandora:sync.
+FAMILIA = {"claro": "/pandora:prompt"}
+PASTA = {"claro": "prompt"}
 
 REPO = "github.com/Pandora-Tech-LTDA/pandora-box"
 
@@ -173,7 +182,7 @@ PECAS = {
 for skill in SKILLS:
     for lang in ("pt", "en"):
         titulo, texto = SKILLS[skill][lang]
-        PECAS[f"skills/{skill}-{lang}.html"] = (banner_skill(skill, "/pandora:sync · Pandora Box", titulo, texto, ICONES[skill]),
+        PECAS[f"skills/{skill}-{lang}.html"] = (banner_skill(skill, f"{FAMILIA.get(skill, '/pandora:sync')} · Pandora Box", titulo, texto, ICONES[skill]),
                                                 f"banners/{skill}-{lang}.webp", 1280, 440)
 
 if __name__ == "__main__":
