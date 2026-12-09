@@ -64,14 +64,14 @@ Escolha a sua plataforma em [Como instalar as skills](../../guias/como-instalar-
 
 ## Créditos e licenças
 
-- `/pandora:sync-me` e `/pandora:sync-docs` são derivadas das skills [`grilling`](https://www.aihero.dev/skills-grilling), [`grill-me`](https://www.aihero.dev/skills-grill-me) e [`grill-with-docs`](https://www.aihero.dev/skills-grill-with-docs) de **Matt Pocock** ([mattpocock/skills](https://github.com/mattpocock/skills), licença MIT; cópia em [`references/mattpocock-skills/LICENSE`](references/mattpocock-skills/LICENSE)).
+- `/pandora:sync-me` e `/pandora:sync-docs` são derivadas das skills [`grilling`](https://www.aihero.dev/skills-grilling), [`grill-me`](https://www.aihero.dev/skills-grill-me) e [`grill-with-docs`](https://www.aihero.dev/skills-grill-with-docs) de **Matt Pocock** ([mattpocock/skills](https://github.com/mattpocock/skills), licença MIT; cópia em [`referencias/sync/mattpocock-skills/LICENSE`](../../referencias/sync/mattpocock-skills/LICENSE)).
 - `/pandora:sync-spec` aproveita ideias de `to-spec` (Matt Pocock, MIT), `wireframes` (ba-toolkit, MIT) e `aidlc-requirements` (AWS, MIT-0); veja [`sync-spec/FONTES.md`](sync-spec/FONTES.md). O padrão visual é o [Pandora DS](../../design-system/).
-- `/pandora:sync-mva` e `/pandora:syncdb` seguem a metodologia MVA, ©2026 Pandora Tech LTDA ([`references/mva/FONTE.md`](references/mva/FONTE.md)).
+- `/pandora:sync-mva` e `/pandora:syncdb` seguem a metodologia MVA, ©2026 Pandora Tech LTDA ([`referencias/sync/mva/FONTE.md`](../../referencias/sync/mva/FONTE.md)).
 
 ## Para quem mantém o projeto
 
 - [`DECISOES.md`](DECISOES.md): decisões de produto e de método.
-- [`references/`](references/): material de origem.
+- [`referencias/sync/`](../../referencias/sync/): material de origem.
 
 ---
 ---
@@ -136,9 +136,9 @@ Pick your platform in [How to install the skills](../../guias/como-instalar-skil
 
 ## Credits and licenses
 
-- `/pandora:sync-me` and `/pandora:sync-docs` are derived from the [`grilling`](https://www.aihero.dev/skills-grilling), [`grill-me`](https://www.aihero.dev/skills-grill-me) and [`grill-with-docs`](https://www.aihero.dev/skills-grill-with-docs) skills by **Matt Pocock** ([mattpocock/skills](https://github.com/mattpocock/skills), MIT license; copy in [`references/mattpocock-skills/LICENSE`](references/mattpocock-skills/LICENSE)).
+- `/pandora:sync-me` and `/pandora:sync-docs` are derived from the [`grilling`](https://www.aihero.dev/skills-grilling), [`grill-me`](https://www.aihero.dev/skills-grill-me) and [`grill-with-docs`](https://www.aihero.dev/skills-grill-with-docs) skills by **Matt Pocock** ([mattpocock/skills](https://github.com/mattpocock/skills), MIT license; copy in [`referencias/sync/mattpocock-skills/LICENSE`](../../referencias/sync/mattpocock-skills/LICENSE)).
 - `/pandora:sync-spec` draws on ideas from `to-spec` (Matt Pocock, MIT), `wireframes` (ba-toolkit, MIT) and `aidlc-requirements` (AWS, MIT-0); see [`sync-spec/FONTES.md`](sync-spec/FONTES.md). The visual standard is [Pandora DS](../../design-system/).
-- `/pandora:sync-mva` and `/pandora:syncdb` follow the MVA methodology, ©2026 Pandora Tech LTDA ([`references/mva/FONTE.md`](references/mva/FONTE.md)).
+- `/pandora:sync-mva` and `/pandora:syncdb` follow the MVA methodology, ©2026 Pandora Tech LTDA ([`referencias/sync/mva/FONTE.md`](../../referencias/sync/mva/FONTE.md)).
 
 The skills themselves are written in Brazilian Portuguese and work in any language the conversation uses.
 

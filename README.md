@@ -66,7 +66,7 @@ Cada skill tem uma página com o que é, quando usar, como usar e o que esperar:
 | [`/pandora:sync-spec`](skills/sync/sync-spec/) | Monta a spec de um produto com telas para uma IA de código construir com segurança | v0.1, em teste |
 | [`/pandora:sync-mva`](skills/sync/sync-mva/) | Monta o MVA de uma automação ou agente a partir do que o `/pandora:sync-docs` registrou | v0.1, em teste |
 | [`/pandora:syncdb`](skills/sync/syncdb/) | Gera bases de dados sintéticas em CSV ou Markdown a partir de um arquivo de exemplo | v0.1, em teste |
-| [`/pandora:sync-me`](skills/sync/sync-me/) | Entrevista sobre uma ideia ou projeto, sem gerar arquivos. É também o método de entrevista que as outras skills usam. | v0.2, em teste |
+| [`/pandora:sync-me`](skills/sync/sync-me/) | Entrevista sobre uma ideia ou projeto, sem gerar arquivos. É também o método de entrevista que as outras skills usam. | v0.3, em teste |
 
 [Conhecer o /pandora:sync ↗](skills/sync/) · [Instalar](#instalação)
 
@@ -136,7 +136,7 @@ O Codex lê skills no formato Agent Skills. Segundo a [documentação do Codex](
 ```text
 Instale para mim as skills da família "sync" do repositório público https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, pasta skills/sync).
 
-Cada subpasta de skills/sync que tem um arquivo SKILL.md é uma skill. Ignore a pasta "references".
+Cada subpasta de skills/sync que tem um arquivo SKILL.md é uma skill.
 
 Copie cada uma dessas subpastas, inteira, para ~/.agents/skills/<nome-da-subpasta>/. Se alguma já existir, me pergunte antes de substituir.
 
@@ -157,7 +157,7 @@ Segundo o [guia do padrão Agent Skills](https://agentskills.io/skill-creation/q
 ```text
 Instale para mim as skills da família "sync" do repositório público https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, pasta skills/sync).
 
-Cada subpasta de skills/sync que tem um arquivo SKILL.md é uma skill. Ignore a pasta "references".
+Cada subpasta de skills/sync que tem um arquivo SKILL.md é uma skill.
 
 Copie cada uma dessas subpastas, inteira, para .agents/skills/<nome-da-subpasta>/, na raiz deste projeto. Se alguma já existir, me pergunte antes de substituir.
 
@@ -195,6 +195,7 @@ Os mesmos passos, com solução de problemas, estão em [Como instalar as skills
 | [`dicas/`](dicas/) | Dicas curtas e boas práticas |
 | [`prompts/`](prompts/) | Prompts testados, prontos para adaptar |
 | [`recursos/`](recursos/) | Ferramentas, leituras e referências recomendadas |
+| [`referencias/`](referencias/) | Material de origem das skills (fontes, licenças e a metodologia MVA). Não faz parte do plugin |
 
 **Por onde começar.** Se você nunca usou uma skill, abra a sua plataforma em [Instalação](#instalação). Se nunca ouviu falar de MCP, leia [O que é MCP](guias/o-que-e-mcp.md).
 
@@ -208,7 +209,7 @@ Encontrou um erro, tem uma dúvida ou quer sugerir um conteúdo? Abra uma [issue
 
 - **Código e skills** (MCPs, scripts, exemplos e as skills): [MIT](LICENSE).
 - **Conteúdo** (textos, guias e dicas): [CC BY 4.0](LICENSE-CONTEUDO.md). Use à vontade, citando a fonte.
-- **Metodologia MVA** (`skills/sync/references/mva/`): © Pandora Tech LTDA, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): uso não comercial, com crédito.
+- **Metodologia MVA** (`referencias/sync/mva/`): © Pandora Tech LTDA, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): uso não comercial, com crédito.
 
 ---
 ---
@@ -268,7 +269,7 @@ Each skill has its own page with what it is, when to use it, how to use it and w
 | [`/pandora:sync-spec`](skills/sync/sync-spec/) | Builds the spec of a product with screens so a coding AI can build it safely | v0.1, testing |
 | [`/pandora:sync-mva`](skills/sync/sync-mva/) | Builds the MVA of an automation or agent from what `/pandora:sync-docs` recorded | v0.1, testing |
 | [`/pandora:syncdb`](skills/sync/syncdb/) | Generates synthetic datasets in CSV or Markdown from a sample file | v0.1, testing |
-| [`/pandora:sync-me`](skills/sync/sync-me/) | Interview about an idea or project, no files created. It is also the interview method the other skills use. | v0.2, testing |
+| [`/pandora:sync-me`](skills/sync/sync-me/) | Interview about an idea or project, no files created. It is also the interview method the other skills use. | v0.3, testing |
 
 [Learn about /pandora:sync ↗](skills/sync/README.md#english)
 
@@ -336,7 +337,7 @@ Codex reads skills in the Agent Skills format. According to the [Codex documenta
 ```text
 Install the "sync" skill family from the public repository https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, folder skills/sync).
 
-Each subfolder of skills/sync that contains a SKILL.md file is a skill. Ignore the "references" folder.
+Each subfolder of skills/sync that contains a SKILL.md file is a skill.
 
 Copy each of these subfolders, in full, to ~/.agents/skills/<subfolder-name>/. If any already exists, ask me before replacing it.
 
@@ -357,7 +358,7 @@ According to the [Agent Skills quickstart](https://agentskills.io/skill-creation
 ```text
 Install the "sync" skill family from the public repository https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, folder skills/sync).
 
-Each subfolder of skills/sync that contains a SKILL.md file is a skill. Ignore the "references" folder.
+Each subfolder of skills/sync that contains a SKILL.md file is a skill.
 
 Copy each of these subfolders, in full, to .agents/skills/<subfolder-name>/, at the root of this project. If any already exists, ask me before replacing it.
 
@@ -393,6 +394,7 @@ The same steps, with troubleshooting, are in [How to install the skills](guias/c
 | [`dicas/`](dicas/) | Short tips and good practices |
 | [`prompts/`](prompts/) | Tested prompts, ready to adapt |
 | [`recursos/`](recursos/) | Recommended tools, reading and references |
+| [`referencias/`](referencias/) | Source material for the skills (sources, licenses and the MVA methodology). Not part of the plugin |
 
 ### Contributing
 
@@ -402,6 +404,6 @@ Found a mistake, have a question or want to suggest content? Open an [issue](../
 
 - **Code and skills** (MCPs, scripts, examples and the skills): [MIT](LICENSE).
 - **Content** (texts, guides and tips): [CC BY 4.0](LICENSE-CONTEUDO.md). Free to use with attribution.
-- **MVA methodology** (`skills/sync/references/mva/`): © Pandora Tech LTDA, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): non-commercial use, with attribution.
+- **MVA methodology** (`referencias/sync/mva/`): © Pandora Tech LTDA, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): non-commercial use, with attribution.
 
 <sub>©2026 Pandora Tech LTDA</sub>

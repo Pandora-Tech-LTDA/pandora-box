@@ -9,7 +9,7 @@ Segundo o [guia do padrão Agent Skills](https://agentskills.io/skill-creation/q
 ```text
 Instale para mim as skills da família "sync" do repositório público https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, pasta skills/sync).
 
-Cada subpasta de skills/sync que tem um arquivo SKILL.md é uma skill. Ignore a pasta "references".
+Cada subpasta de skills/sync que tem um arquivo SKILL.md é uma skill.
 
 Copie cada uma dessas subpastas, inteira, para .agents/skills/<nome-da-subpasta>/, na raiz deste projeto. Se alguma já existir, me pergunte antes de substituir.
 
@@ -39,7 +39,7 @@ According to the [Agent Skills quickstart](https://agentskills.io/skill-creation
 ```text
 Install the "sync" skill family from the public repository https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, folder skills/sync).
 
-Each subfolder of skills/sync that contains a SKILL.md file is a skill. Ignore the "references" folder.
+Each subfolder of skills/sync that contains a SKILL.md file is a skill.
 
 Copy each of these subfolders, in full, to .agents/skills/<subfolder-name>/, at the root of this project. If any already exists, ask me before replacing it.
 
