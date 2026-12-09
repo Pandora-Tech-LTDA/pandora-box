@@ -211,6 +211,12 @@ Os mesmos passos, com solução de problemas, estão em [Como instalar as skills
 
 Encontrou um erro, tem uma dúvida ou quer sugerir um conteúdo? Abra uma [issue](https://github.com/Pandora-Tech-LTDA/pandora-box/issues/new/choose). Para contribuir com material, leia o [guia de contribuição](CONTRIBUTING.md).
 
+## Agradecimentos
+
+As skills `/pandora:sync-me` e `/pandora:sync-docs` são derivadas das skills [`grilling`](https://www.aihero.dev/skills-grilling), [`grill-me`](https://www.aihero.dev/skills-grill-me) e [`grill-with-docs`](https://www.aihero.dev/skills-grill-with-docs) de **Matt Pocock** ([mattpocock/skills](https://github.com/mattpocock/skills), licença MIT). Foi delas que veio o método de entrevista de toda a família Sync. Obrigado, Matt!
+
+O `/pandora:sync-spec` também aproveita ideias de `to-spec` (Matt Pocock, MIT), `wireframes` ([ba-toolkit](https://github.com/TakhirKudusov/ba-toolkit), MIT) e `aidlc-requirements` ([AWS](https://github.com/aws-samples/sample-aidlc-decisions-driven-skill), MIT-0). Detalhes em [`skills/sync/sync-spec/FONTES.md`](skills/sync/sync-spec/FONTES.md).
+
 ## Licença
 
 - **Código e skills** (MCPs, scripts, exemplos e as skills): [MIT](LICENSE).
@@ -411,6 +417,12 @@ The same steps, with troubleshooting, are in [How to install the skills](guias/c
 ### Contributing
 
 Found a mistake, have a question or want to suggest content? Open an [issue](https://github.com/Pandora-Tech-LTDA/pandora-box/issues/new/choose). To contribute material, read the [contribution guide](CONTRIBUTING.md).
+
+### Acknowledgements
+
+`/pandora:sync-me` and `/pandora:sync-docs` are derived from **Matt Pocock**'s [`grilling`](https://www.aihero.dev/skills-grilling), [`grill-me`](https://www.aihero.dev/skills-grill-me) and [`grill-with-docs`](https://www.aihero.dev/skills-grill-with-docs) skills ([mattpocock/skills](https://github.com/mattpocock/skills), MIT license). They gave the whole Sync family its interview method. Thank you, Matt!
+
+`/pandora:sync-spec` also draws on ideas from `to-spec` (Matt Pocock, MIT), `wireframes` ([ba-toolkit](https://github.com/TakhirKudusov/ba-toolkit), MIT) and `aidlc-requirements` ([AWS](https://github.com/aws-samples/sample-aidlc-decisions-driven-skill), MIT-0). Details in [`skills/sync/sync-spec/FONTES.md`](skills/sync/sync-spec/FONTES.md) (in Portuguese).
 
 ### License
 
