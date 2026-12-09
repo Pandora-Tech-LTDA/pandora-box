@@ -16,7 +16,7 @@ Sugestões e correções são bem-vindas. A Pandora Box é a base de conheciment
 - Frases curtas e afirmativas. Sem emoji nos textos.
 - Nomes de arquivos e pastas em `kebab-case`, sem acentos: `como-criar-uma-mcp.md`.
 - Cada pasta tem um `README.md` com o índice. Ao adicionar algo, atualize o índice.
-- Use os modelos em `mcps/_modelo/` e `skills/_modelo/`.
+- Use o modelo em `skills/_modelo/` para criar uma skill.
 - Skills ficam em `skills/<família>/<skill>/SKILL.md`, com uma página `README.md` na mesma pasta.
 
 ## Segurança
