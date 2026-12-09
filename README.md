@@ -209,7 +209,7 @@ Os mesmos passos, com solução de problemas, estão em [Como instalar as skills
 
 ## Contribuir
 
-Encontrou um erro, tem uma dúvida ou quer sugerir um conteúdo? Abra uma [issue](../../issues/new/choose). Para contribuir com material, leia o [guia de contribuição](CONTRIBUTING.md).
+Encontrou um erro, tem uma dúvida ou quer sugerir um conteúdo? Abra uma [issue](https://github.com/Pandora-Tech-LTDA/pandora-box/issues/new/choose). Para contribuir com material, leia o [guia de contribuição](CONTRIBUTING.md).
 
 ## Licença
 
@@ -410,7 +410,7 @@ The same steps, with troubleshooting, are in [How to install the skills](guias/c
 
 ### Contributing
 
-Found a mistake, have a question or want to suggest content? Open an [issue](../../issues/new/choose). To contribute material, read the [contribution guide](CONTRIBUTING.md).
+Found a mistake, have a question or want to suggest content? Open an [issue](https://github.com/Pandora-Tech-LTDA/pandora-box/issues/new/choose). To contribute material, read the [contribution guide](CONTRIBUTING.md).
 
 ### License
 

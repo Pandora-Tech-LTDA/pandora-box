@@ -29,7 +29,7 @@ Páginas de cada skill: [sync-me](https://github.com/Pandora-Tech-LTDA/pandora-b
 
 **Exemplo:** você quer um agente que analise a frequência dos funcionários. O `/pandora:sync-docs` esclarece a dor, quem usa a análise e quais regras de ponto valem. O `/pandora:sync-mva` define que o agente precisa de uma planilha de frequência e da política de ponto e escreve o prompt com casos de teste. O `/pandora:syncdb` cria uma planilha fictícia com os mesmos campos da real. Se depois virar um produto com telas, o `/pandora:sync-spec` escreve a spec para uma IA de código construir.
 
-**Situação:** em teste. `sync-me` na versão 0.2; as demais na 0.1.
+**Situação:** em teste. `sync-me` na versão 0.3; as demais na 0.1.
 
 ## Instalação
 
@@ -76,7 +76,7 @@ Skill pages: [sync-me](https://github.com/Pandora-Tech-LTDA/pandora-box/tree/mai
 
 The skills are written in Brazilian Portuguese and work in any language.
 
-**Status:** in testing. `sync-me` at version 0.2; the others at 0.1.
+**Status:** in testing. `sync-me` at version 0.3; the others at 0.1.
 
 ## Installation
 

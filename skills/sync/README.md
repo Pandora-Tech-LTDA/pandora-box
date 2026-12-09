@@ -8,7 +8,7 @@
 
 A maioria dos projetos com IA começa pela ferramenta e descobre o problema no meio do caminho. O `/pandora:sync` inverte a ordem: primeiro vêm as perguntas, depois a construção.
 
-> **Situação.** As cinco skills estão publicadas e em teste: `sync-me` na versão 0.2, as demais na 0.1. Cada uma tem uma página própria: abra a pasta da skill na tabela abaixo.
+> **Situação.** As cinco skills estão publicadas e em teste: `sync-me` na versão 0.3, as demais na 0.1. Cada uma tem uma página própria: abra a pasta da skill na tabela abaixo.
 
 ---
 
@@ -88,7 +88,7 @@ Escolha a sua plataforma em [Como instalar as skills](../../guias/como-instalar-
 
 Most AI projects start with the tool and discover the problem halfway through. `/pandora:sync` reverses the order: questions first, building second.
 
-> **Status.** All five skills are published and in testing: `sync-me` at version 0.2, the others at 0.1. Each has its own page: open the skill folder in the table below.
+> **Status.** All five skills are published and in testing: `sync-me` at version 0.3, the others at 0.1. Each has its own page: open the skill folder in the table below.
 
 ## How it works
 
