@@ -1,10 +1,23 @@
-<img src="https://raw.githubusercontent.com/Pandora-Tech-LTDA/pandora-box/main/assets/banner-sync.png" alt="/pandora:sync. A IA pergunta. Você decide." width="100%">
+<img src="https://raw.githubusercontent.com/Pandora-Tech-LTDA/pandora-box/main/assets/banner.png" alt="Pandora Box. Abra a caixa. O conhecimento se espalha." width="100%">
 
 # Pandora Box
 
 **Português** · [English](#english)
 
 Skills abertas da Pandora para trabalhar com IA com critério. Este plugin reúne todas as skills da [Pandora Box](https://github.com/Pandora-Tech-LTDA/pandora-box) num só pacote e é atualizado a cada nova versão.
+
+## As skills
+
+| Família | Skill | Para quê |
+|---|---|---|
+| `/pandora:sync` | `/pandora:sync-docs` | Entender e documentar um projeto. **Comece por aqui.** |
+| `/pandora:sync` | `/pandora:sync-spec` | Montar a spec de um produto com telas |
+| `/pandora:sync` | `/pandora:sync-mva` | Montar o MVA de uma automação ou agente |
+| `/pandora:sync` | `/pandora:syncdb` | Criar dados sintéticos sem expor dados reais |
+| `/pandora:sync` | `/pandora:sync-me` | Amadurecer uma ideia, sem gerar arquivos |
+| `/pandora:prompt` | `/pandora:claro` | Montar um prompt excelente pelo método CLARO |
+
+Na dúvida: para construir um produto ou uma automação, comece pelo `/pandora:sync-docs`. Para pedir algo a uma IA e acertar na primeira tentativa, use o `/pandora:claro`.
 
 ## Família /pandora:sync
 
@@ -31,7 +44,7 @@ Páginas de cada skill: [sync-me](https://github.com/Pandora-Tech-LTDA/pandora-b
 
 **Situação:** em teste. `sync-me` na versão 0.3; as demais na 0.1.
 
-## /pandora:claro
+## Família /pandora:prompt
 
 | Skill | Para quê |
 |---|---|
@@ -53,11 +66,26 @@ Página da skill: [claro](https://github.com/Pandora-Tech-LTDA/pandora-box/tree/
 
 <a id="english"></a>
 
+<img src="https://raw.githubusercontent.com/Pandora-Tech-LTDA/pandora-box/main/assets/banner-en.png" alt="Pandora Box. Open the box. Let knowledge spread." width="100%">
+
 # Pandora Box
 
 **English** · [Português](#pandora-box)
 
 Pandora's open skills for working with AI with sound judgment. This plugin bundles every [Pandora Box](https://github.com/Pandora-Tech-LTDA/pandora-box) skill in one package and is updated with each new version.
+
+## The skills
+
+| Family | Skill | Purpose |
+|---|---|---|
+| `/pandora:sync` | `/pandora:sync-docs` | Understand and document a project. **Start here.** |
+| `/pandora:sync` | `/pandora:sync-spec` | Build the spec of a product with screens |
+| `/pandora:sync` | `/pandora:sync-mva` | Build the MVA of an automation or agent |
+| `/pandora:sync` | `/pandora:syncdb` | Create synthetic data without exposing real data |
+| `/pandora:sync` | `/pandora:sync-me` | Develop an idea, without creating files |
+| `/pandora:prompt` | `/pandora:claro` | Build an excellent prompt with the CLARO method |
+
+Not sure? To build a product or an automation, start with `/pandora:sync-docs`. To ask an AI for something and get it right the first time, use `/pandora:claro`.
 
 ## /pandora:sync family
 
@@ -86,7 +114,7 @@ The skills are written in Brazilian Portuguese and work in any language.
 
 **Status:** in testing. `sync-me` at version 0.3; the others at 0.1.
 
-## /pandora:claro
+## /pandora:prompt family
 
 | Skill | Purpose |
 |---|---|
