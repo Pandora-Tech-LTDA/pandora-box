@@ -68,6 +68,8 @@
 
 - **Nome dos comandos na documentação:** sempre com o prefixo do plugin, `/pandora:sync-me`, `/pandora:sync-docs`, `/pandora:sync-spec`, `/pandora:sync-mva` e `/pandora:syncdb`. O guia de instalação explica que, nas skills avulsas, o comando fica sem o prefixo.
 
+- **Pandora DS v2 (plugin 0.3.4):** o padrão visual que o `/sync-spec` coloca nas specs passa a ser o Pandora DS v2, na linguagem do novo design system da Pandora (D20 em `sync/decisoes.md`). Mesmas classes e temas da v1; muda o resumo de cada tema e o link fixo da folha de estilo.
+
 ## Em aberto
 
 - Testar a `/sync-spec` num projeto real e ajustar.

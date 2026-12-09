@@ -108,7 +108,13 @@ Projeto: skill `/sync-spec`, da família Sync (Pandora Box). As decisões D1 a D
 - **Decisão:** a spec é gravada em `sync/spec.md`, não em `sync/requisitos.md` como dizia a D1.
 - **Motivo:** o nome acompanha o nome da skill (`/sync-spec`), adotado na implementação; apontado na auditoria.
 
-## D19. Versão fixa do Pandora DS v1.1
+## D19. Versão fixa do Pandora DS v1.1 (commit substituído por D20)
 - **Data:** 2026-11-19
 - **Decisão:** a folha de estilo citada nas specs passa a ser a do Pandora DS v1.1, fixada no commit `3d9b720cdc7b742ddd9068431e2b982aa410cbb1`. O `/sync-spec` lê o resumo dos temas da versão atual (`main`), mas o link da folha de estilo dentro dele é sempre um commit fixo; como o bloco é copiado para a spec, a spec não muda depois. Substitui o commit da D17.
 - **Motivo:** a auditoria mostrou que o resumo do commit da D17 ainda apontava para uma tag inexistente, e a v1.1 corrigiu contraste e foco.
+
+## D20. Pandora DS v2 na linguagem do design system da Pandora
+- **Data:** 2026-12-09
+- **Decisão:** o Pandora DS passa à v2, com a linguagem do design system da Pandora no regime de produto (papel e tinta, roxo só como estado, Plus Jakarta Sans nos títulos, escala contida, pílula em botões e selos, fios de 1px, sem sombra). Mantém as classes `ds-` e os quatro temas da v1, para que a troca seja só de link. A folha de estilo citada nas specs fica fixada no commit `66c71d862d5d418e69f9a03c2bc1f6d3f40246d4`; a v1.1 continua disponível no commit da D19. Substitui o commit da D19.
+- **Motivo:** "precisamos atualizar os banners e linguagem visual do repo com o novo ds da pandora".
+- **Alternativas descartadas:** trocar os nomes das classes e dos temas pelos do design system da Pandora (quebraria quem já usa a v1); deixar o Pandora DS na linguagem antiga.
