@@ -20,7 +20,7 @@
 - **Ambiente:** Claude.ai, Claude Cowork e Claude Code (plataformas principais). Por seguirem o formato aberto Agent Skills, as skills também são documentadas para OpenAI Codex, VS Code com GitHub Copilot e outros agentes compatíveis, marcadas como "compatível, não testado". Há um guia de instalação por plataforma em `guias/instalar/`. No Claude.ai e no Cowork, a instalação é pelo envio de um .zip por skill; os .zip são gerados automaticamente (workflow `publicar-skills`) e publicados na release `skills` do GitHub, com links fixos.
 - **Ritmo da entrevista:** sempre uma pergunta por vez, a que mais muda a visão primeiro, esperando a resposta antes da próxima. Não agrupa perguntas, nem as pequenas. (Revisado: a primeira versão seguia o `grilling`, em rodadas numeradas com toda a fronteira, e aceitava uma pergunta por vez como opção.)
 - **Resposta recomendada:** aparece por padrão, e o usuário tem a opção de escondê-la, para responder sem ver a sugestão da IA.
-- **`/sync-mva` usa as etapas 3 a 5 do MVA** (modelagem → hipótese → contexto) como árvore de decisões. Referência principal: `references/mva/templates/agente-construtor-mva-v0.1.md`.
+- **`/sync-mva` usa as etapas 3 a 5 do MVA** (modelagem → hipótese → contexto) como árvore de decisões. Referência principal: `referencias/mva/templates/agente-construtor-mva-v0.1.md`.
 - **Pacote do `/sync-mva` (v1):**
   - o prompt do agente, já com teste automatizado: alguns casos de teste (entrada + saída esperada) que o próprio agente executa para se avaliar antes de começar a trabalhar;
   - os documentos de referência (gerados com o `syncdb` quando forem dados sintéticos);
@@ -38,7 +38,7 @@
   - o prompt (instruções) do projeto;
   - o manual de montagem do agente no Cowork (ver o pacote do `/sync-mva`, mais acima).
 - **Encerramento do `/sync-mva`:** a entrevista segue até a própria skill concluir que entendeu. Então ela diz algo como: "Já entendi. Se você tiver mais alguma informação, me diga; senão, posso gerar agora os materiais para você montar o seu MVA." Os materiais só são gerados depois da resposta do usuário.
-- **Estrutura de pastas:** cada skill fica em `skills/sync/<nome>/SKILL.md` (`sync-me`, `sync-docs`, `sync-spec`, `sync-mva`, `syncdb`). O guia de instalação copia toda subpasta com `SKILL.md`, exceto `references/`.
+- **Estrutura de pastas:** cada skill fica em `skills/sync/<nome>/SKILL.md` (`sync-me`, `sync-docs`, `sync-spec`, `sync-mva`, `syncdb`). O guia de instalação copia toda subpasta com `SKILL.md`. A metodologia MVA fica fora do plugin, em `referencias/mva/` na raiz do repositório. As cópias das skills originais de Matt Pocock foram removidas: os créditos ficam no README e a licença MIT, em `sync-me/LICENSE` e `sync-docs/LICENSE` (revisado: o material ficava em `skills/sync/references/`, e o Claude Code listava como skills os `SKILL.md` originais copiados ali).
 - **Créditos:** `/sync-me` e `/sync-docs` citam Matt Pocock com link para [mattpocock/skills](https://github.com/mattpocock/skills) e para a página da skill de origem. `/sync-mva` e `/syncdb` citam a metodologia MVA da Pandora Tech LTDA.
 - **Documentação para iniciantes:** o README raiz lista as ferramentas e skills, e o guia `guias/como-instalar-skills.md` traz prompts prontos para instalar no Claude Code e no Cowork.
 
@@ -64,7 +64,7 @@
 - **Situação (2026-11-19):** `/sync-spec` publicada na versão 0.1, em teste, junto com o Pandora DS v1 (`design-system/`). Cada skill tem uma página própria (`README.md` na pasta da skill) com o que é, quando usar, como usar e resultados esperados. Plugin 0.3.0.
 
 - **Revisão pós-auditoria (plugin 0.3.1):** registro do `/sync-docs` com seções Visão, Em aberto, Suposições e Riscos; contradições entre `sync-me`, `sync-docs` e `sync-mva` resolvidas; eficiência no `/sync-spec`; Pandora DS v1.1 com contraste corrigido; `sync-me` na versão 0.2 nas páginas.
-- **Licença do MVA:** o material da metodologia MVA (`skills/sync/references/mva/`) é © Pandora Tech LTDA, sob **CC BY-NC 4.0** (uso não comercial, com crédito). As skills (texto e código) seguem MIT; o restante do conteúdo do repositório, CC BY 4.0.
+- **Licença do MVA:** o material da metodologia MVA (`referencias/mva/`) é © Pandora Tech LTDA, sob **CC BY-NC 4.0** (uso não comercial, com crédito). As skills (texto e código) seguem MIT; o restante do conteúdo do repositório, CC BY 4.0.
 
 - **Nome dos comandos na documentação:** sempre com o prefixo do plugin, `/pandora:sync-me`, `/pandora:sync-docs`, `/pandora:sync-spec`, `/pandora:sync-mva` e `/pandora:syncdb`. O guia de instalação explica que, nas skills avulsas, o comando fica sem o prefixo.
 

@@ -9,7 +9,7 @@ O Codex lê skills no formato Agent Skills. Segundo a [documentação do Codex](
 ```text
 Instale para mim as skills da família "sync" do repositório público https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, pasta skills/sync).
 
-Cada subpasta de skills/sync que tem um arquivo SKILL.md é uma skill. Ignore a pasta "references".
+Cada subpasta de skills/sync que tem um arquivo SKILL.md é uma skill.
 
 Copie cada uma dessas subpastas, inteira, para ~/.agents/skills/<nome-da-subpasta>/. Se alguma já existir, me pergunte antes de substituir.
 
@@ -39,7 +39,7 @@ Codex reads skills in the Agent Skills format. According to the [Codex documenta
 ```text
 Install the "sync" skill family from the public repository https://github.com/Pandora-Tech-LTDA/pandora-box (branch main, folder skills/sync).
 
-Each subfolder of skills/sync that contains a SKILL.md file is a skill. Ignore the "references" folder.
+Each subfolder of skills/sync that contains a SKILL.md file is a skill.
 
 Copy each of these subfolders, in full, to ~/.agents/skills/<subfolder-name>/. If any already exists, ask me before replacing it.
 

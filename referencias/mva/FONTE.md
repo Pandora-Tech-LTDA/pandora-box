@@ -30,6 +30,6 @@ Arquivos copiados:
 - `docs/` (visão geral e etapas 00 a 07, mais `whitepaper-v0.1.md`)
 - `templates/`
 
-A única alteração em relação ao original é o aviso de propriedade e data no topo de `README.md` e de `docs/whitepaper-v0.1.md`.
+Alterações em relação ao original: o aviso de propriedade e data no topo de `README.md` e de `docs/whitepaper-v0.1.md`, e, em `README.md`, a remoção dos links para pastas que não foram copiadas (`playbook/`, `applications/`, `references/` e `decisions/`).
 
 > **Observação:** o nome "Minimum Viable Automation" ainda é uma hipótese pendente de validação.
