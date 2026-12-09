@@ -195,7 +195,7 @@ Os mesmos passos, com solução de problemas, estão em [Como instalar as skills
 | [`dicas/`](dicas/) | Dicas curtas e boas práticas |
 | [`prompts/`](prompts/) | Prompts testados, prontos para adaptar |
 | [`recursos/`](recursos/) | Ferramentas, leituras e referências recomendadas |
-| [`referencias/`](referencias/) | Material de origem das skills (fontes, licenças e a metodologia MVA). Não faz parte do plugin |
+| [`referencias/`](referencias/) | Metodologia MVA, base do `/pandora:sync-mva` e do `/pandora:syncdb`. Não faz parte do plugin |
 
 **Por onde começar.** Se você nunca usou uma skill, abra a sua plataforma em [Instalação](#instalação). Se nunca ouviu falar de MCP, leia [O que é MCP](guias/o-que-e-mcp.md).
 
@@ -209,7 +209,7 @@ Encontrou um erro, tem uma dúvida ou quer sugerir um conteúdo? Abra uma [issue
 
 - **Código e skills** (MCPs, scripts, exemplos e as skills): [MIT](LICENSE).
 - **Conteúdo** (textos, guias e dicas): [CC BY 4.0](LICENSE-CONTEUDO.md). Use à vontade, citando a fonte.
-- **Metodologia MVA** (`referencias/sync/mva/`): © Pandora Tech LTDA, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): uso não comercial, com crédito.
+- **Metodologia MVA** (`referencias/mva/`): © Pandora Tech LTDA, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): uso não comercial, com crédito.
 
 ---
 ---
@@ -394,7 +394,7 @@ The same steps, with troubleshooting, are in [How to install the skills](guias/c
 | [`dicas/`](dicas/) | Short tips and good practices |
 | [`prompts/`](prompts/) | Tested prompts, ready to adapt |
 | [`recursos/`](recursos/) | Recommended tools, reading and references |
-| [`referencias/`](referencias/) | Source material for the skills (sources, licenses and the MVA methodology). Not part of the plugin |
+| [`referencias/`](referencias/) | The MVA methodology behind `/pandora:sync-mva` and `/pandora:syncdb`. Not part of the plugin |
 
 ### Contributing
 
@@ -404,6 +404,6 @@ Found a mistake, have a question or want to suggest content? Open an [issue](../
 
 - **Code and skills** (MCPs, scripts, examples and the skills): [MIT](LICENSE).
 - **Content** (texts, guides and tips): [CC BY 4.0](LICENSE-CONTEUDO.md). Free to use with attribution.
-- **MVA methodology** (`referencias/sync/mva/`): © Pandora Tech LTDA, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): non-commercial use, with attribution.
+- **MVA methodology** (`referencias/mva/`): © Pandora Tech LTDA, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): non-commercial use, with attribution.
 
 <sub>©2026 Pandora Tech LTDA</sub>
