@@ -16,6 +16,13 @@ Durante a conversa, você <i>vê nascer o glossário, as decisões e a spec do p
 [![Baixe a última versão do plugin](https://img.shields.io/github/v/release/Pandora-Tech-LTDA/pandora-box?label=%E2%AC%87%20baixe%20a%20%C3%BAltima%20vers%C3%A3o&style=for-the-badge&color=7024AE)](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip)<br>
 <sub>Um arquivo só, com todas as skills. [Como instalar](#instalação) · [Todas as versões](https://github.com/Pandora-Tech-LTDA/pandora-box/releases)</sub>
 
+**No Claude Code**, instale pelo marketplace e receba as atualizações:
+
+```
+/plugin marketplace add Pandora-Tech-LTDA/pandora-box
+/plugin install pandora@pandora-box
+```
+
 <br>
 
 [![Licença do código: MIT](https://img.shields.io/badge/c%C3%B3digo-MIT-7024AE?style=flat-square)](LICENSE)
@@ -229,6 +236,13 @@ During the conversation, you watch the glossary, the decisions and the project s
 
 [![Download the latest plugin version](https://img.shields.io/github/v/release/Pandora-Tech-LTDA/pandora-box?label=%E2%AC%87%20download%20the%20latest%20version&style=for-the-badge&color=7024AE)](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip)<br>
 <sub>A single file with every skill. [How to install](#installation) · [All versions](https://github.com/Pandora-Tech-LTDA/pandora-box/releases)</sub>
+
+**On Claude Code**, install from the marketplace and get updates:
+
+```
+/plugin marketplace add Pandora-Tech-LTDA/pandora-box
+/plugin install pandora@pandora-box
+```
 
 </div>
 
