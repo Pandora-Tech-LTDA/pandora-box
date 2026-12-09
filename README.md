@@ -9,12 +9,19 @@
 <b> ✅ Você responde às perguntas;</b> o Pandora Box extrai o que você sabe e <b>transforma em documentação</b> para o desenvolvimento.
 Durante a conversa, você <i>vê nascer o glossário, as decisões e a spec do projeto</i>, prontos para guiar a IA que vai construir.
 
-<sub>A caixa de conhecimento aberto da Pandora: skills, MCPs, guias e prompts para trabalhar com IA com critério, do primeiro passo ao uso avançado.</sub>
+<sub>A caixa de conhecimento aberto da Pandora: skills, guias e prompts para trabalhar com IA com critério, do primeiro passo ao uso avançado. Em breve, MCPs.</sub>
 
 <br>
 
 [![Baixe a última versão do plugin](https://img.shields.io/github/v/release/Pandora-Tech-LTDA/pandora-box?label=%E2%AC%87%20baixe%20a%20%C3%BAltima%20vers%C3%A3o&style=for-the-badge&color=7024AE)](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip)<br>
 <sub>Um arquivo só, com todas as skills. [Como instalar](#instalação) · [Todas as versões](https://github.com/Pandora-Tech-LTDA/pandora-box/releases)</sub>
+
+**No Claude Code**, instale pelo marketplace e receba as atualizações:
+
+```
+/plugin marketplace add Pandora-Tech-LTDA/pandora-box
+/plugin install pandora@pandora-box
+```
 
 <br>
 
@@ -190,10 +197,9 @@ Os mesmos passos, com solução de problemas, estão em [Como instalar as skills
 |---|---|
 | [`skills/`](skills/) | Skills: instruções empacotadas para tarefas recorrentes |
 | [`design-system/`](design-system/) | Pandora DS: design system de referência, com quatro temas, para experimentos |
-| [`mcps/`](mcps/) | Servidores MCP (Model Context Protocol), com instalação e uso |
 | [`guias/`](guias/) | Tutoriais passo a passo, do básico ao avançado |
-| [`dicas/`](dicas/) | Dicas curtas e boas práticas |
-| [`prompts/`](prompts/) | Prompts testados, prontos para adaptar |
+| [`dicas/`](dicas/) | Dicas curtas: o que criar com o plugin, o que é um MVA |
+| [`prompts/`](prompts/) | Prompts prontos para adaptar, como os de cada etapa de um MVA |
 | [`recursos/`](recursos/) | Ferramentas, leituras e referências recomendadas |
 | [`referencias/`](referencias/) | Metodologia MVA, base do `/pandora:sync-mva` e do `/pandora:syncdb`. Não faz parte do plugin |
 
@@ -230,11 +236,18 @@ During the conversation, you watch the glossary, the decisions and the project s
 [![Download the latest plugin version](https://img.shields.io/github/v/release/Pandora-Tech-LTDA/pandora-box?label=%E2%AC%87%20download%20the%20latest%20version&style=for-the-badge&color=7024AE)](https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest/download/pandora-box-plugin_latest.zip)<br>
 <sub>A single file with every skill. [How to install](#installation) · [All versions](https://github.com/Pandora-Tech-LTDA/pandora-box/releases)</sub>
 
+**On Claude Code**, install from the marketplace and get updates:
+
+```
+/plugin marketplace add Pandora-Tech-LTDA/pandora-box
+/plugin install pandora@pandora-box
+```
+
 </div>
 
 ## Pandora Box
 
-**Pandora's open knowledge box.** Skills, MCPs, guides and prompts for working with AI with sound judgment, from first steps to advanced use. Most material is written in Brazilian Portuguese; the skills work in any language.
+**Pandora's open knowledge box.** Skills, guides and prompts for working with AI with sound judgment, from first steps to advanced use. MCPs coming soon. Most material is written in Brazilian Portuguese; the skills work in any language.
 
 ### Why Pandora Box
 
@@ -389,10 +402,9 @@ The same steps, with troubleshooting, are in [How to install the skills](guias/c
 |---|---|
 | [`skills/`](skills/) | Skills: packaged instructions for recurring tasks |
 | [`design-system/`](design-system/) | Pandora DS: reference design system with four themes, for experiments |
-| [`mcps/`](mcps/) | MCP (Model Context Protocol) servers, with setup and usage |
 | [`guias/`](guias/) | Step-by-step guides, from basic to advanced |
-| [`dicas/`](dicas/) | Short tips and good practices |
-| [`prompts/`](prompts/) | Tested prompts, ready to adapt |
+| [`dicas/`](dicas/) | Short tips: what to build with the plugin, what an MVA is (in Portuguese) |
+| [`prompts/`](prompts/) | Prompts ready to adapt, such as one for each MVA stage (in Portuguese) |
 | [`recursos/`](recursos/) | Recommended tools, reading and references |
 | [`referencias/`](referencias/) | The MVA methodology behind `/pandora:sync-mva` and `/pandora:syncdb`. Not part of the plugin |
 

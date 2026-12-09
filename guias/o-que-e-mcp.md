@@ -32,5 +32,5 @@ qualquer assistente que também fala.
 
 ## Próximos passos
 
-- Veja as MCPs disponíveis em [`../mcps/`](../mcps/).
+- As MCPs da Pandora Box estão a caminho. Enquanto isso, veja os [recursos recomendados](../recursos/).
 - Documentação oficial: <https://modelcontextprotocol.io>

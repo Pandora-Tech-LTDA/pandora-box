@@ -95,4 +95,7 @@ jobs:
             mv "legado/pandora-box-plugin_v$VERSAO.zip" legado/pandora.zip
             rm legado/pandora-box-plugin_latest.zip
             gh release upload skills legado/*.zip --clobber
+            gh release edit skills --latest=false \
+              --title "Links antigos (use a versão mais recente)" \
+              --notes "Esta release existe só para não quebrar links antigos. A versão mais recente do plugin está em https://github.com/Pandora-Tech-LTDA/pandora-box/releases/latest"
           fi
